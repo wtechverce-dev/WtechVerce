@@ -79,11 +79,40 @@ function PillBtn({ href, children, filled = false }: { href: string; children: R
 }
 
 // ─── FAQ ITEM ────────────────────────────────────────────────
+
 const faqs = [
-  { q: "What does a custom web development project include?", a: "Our custom web development includes full-stack engineering, scalable architecture, responsive UI design, and seamless API integrations tailored to your business." },
-  { q: "How long does custom software development take?", a: "Timelines vary depending on complexity. A standard web application or SaaS MVP typically takes 8–12 weeks to design, develop, and launch." },
-  { q: "What is the difference between a template website and a custom website?", a: "A template website restricts you to pre-built layouts and bloated code, hurting performance. A custom website is engineered from scratch for lightning-fast speeds, unique branding, and unconstrained scalability." },
-  { q: "Can WTechVerce build custom SaaS software?", a: "Yes. We specialize in building secure, multi-tenant SaaS products using modern frameworks like Next.js, Node.js, and integrating complex features like Stripe billing." },
+  {
+    q: "What Does a Website Development Company Do?",
+    a: "A website development company plans, designs, and builds websites that help businesses establish their online presence. WTechVerce develops professional business websites, custom websites, responsive web experiences, and eCommerce solutions based on each client's goals and requirements."
+  },
+  {
+    q: "What Website Development Services Does WTechVerce Offer?",
+    a: "WTechVerce provides website design and development services, custom web development, responsive website development, WordPress development, and eCommerce website development. We also help businesses improve existing websites through redesigns, updates, and ongoing changes."
+  },
+  {
+    q: "Do You Provide Custom Website Development Services?",
+    a: "Yes. We provide custom website development services tailored to your business, brand, and functional requirements. Whether you need a new business website or a custom web application, our team works around your project goals rather than relying on a one-size-fits-all solution."
+  },
+  {
+    q: "Can You Redesign or Update an Existing Website?",
+    a: "Yes. WTechVerce can redesign existing websites, update website content, improve layouts, make requested changes, and add or refine functionality. Whether your website needs a visual refresh or specific improvements, we can work with your existing website requirements."
+  },
+  {
+    q: "Do You Build eCommerce Websites?",
+    a: "Yes. We develop eCommerce websites for businesses that want to sell products online. Our eCommerce solutions include Shopify and WooCommerce development, product pages, shopping experiences, and checkout functionality tailored to your business needs."
+  },
+  {
+    q: "Do You Offer WordPress Website Development?",
+    a: "Yes. WTechVerce provides WordPress website development for businesses that need professional, manageable websites. We can create custom WordPress websites and tailor existing WordPress websites to your design and functionality requirements."
+  },
+  {
+    q: "Do You Build Responsive Websites?",
+    a: "Yes. We provide responsive web development to make websites work smoothly across desktops, tablets, and mobile devices. We focus on adaptable layouts, clear navigation, and consistent user experiences across different screen sizes."
+  },
+  {
+    q: "How Much Do Custom Website Development Services Cost?",
+    a: "The cost depends on your website's size, design requirements, functionality, integrations, and overall project scope. Contact WTechVerce with your requirements to discuss a suitable solution and project estimate."
+  }
 ];
 
 function FAQItem({ faq, index }: { faq: { q: string; a: string }; index: number }) {
@@ -116,22 +145,32 @@ function FAQItem({ faq, index }: { faq: { q: string; a: string }; index: number 
 // ─── TESTIMONIALS DATA ───────────────────────────────────────
 const testimonials = [
   {
-    quote: "WTechVerce rebuilt our SaaS platform and doubled our conversion rate in 3 months. The transparency in reporting and coordination is unlike any agency we've ever used.",
+    quote:
+      "WTechVerce helped us improve our website with a modern design, better performance, and a smoother user experience. Their team understood our requirements and delivered a solution that matched our business needs.",
     name: "Sarah Jenkins",
     role: "Founder, TechFlow SaaS",
-    avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80",
+    avatar: "/images/testimonials/sarah-jenkins.jpg",
   },
   {
-    quote: "Their SEO work took our dental clinic from page 5 to position 1 for our main keywords in under 4 months. Patient inquiries went up 3x. Best investment we've made.",
+    quote:
+      "We worked with WTechVerce to improve our website's search visibility. Their SEO work helped us improve our online presence, target relevant searches, and attract more potential customers.",
     name: "Dr. Khalid Raza",
     role: "Owner, Smile Dental Clinic",
-    avatar: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=150&q=80",
+    avatar: "/images/testimonials/khalid-raza.jpg",
   },
   {
-    quote: "The local SEO results were immediate. Within 60 days we were ranking in the Google 3-Pack for all our main service areas. Lead volume from organic more than tripled.",
+    quote:
+      "WTechVerce delivered a website that better represents our business and makes it easier for customers to explore our services. Communication throughout the web development process was clear and professional.",
+    name: "Michael Anderson",
+    role: "Business Owner",
+    avatar: "/images/testimonials/michael-anderson.jpg",
+  },
+  {
+    quote:
+      "Their local SEO approach helped us strengthen our visibility in local search results. The team was clear about the work being done and focused on improving our website's presence for relevant searches.",
     name: "Maria Santos",
     role: "Director, Santos Home Services",
-    avatar: "https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=150&q=80",
+    avatar: "/images/testimonials/maria-santos.jpg",
   },
 ];
 
@@ -158,22 +197,22 @@ export default function Home() {
           <div className="inline-flex items-center gap-3 px-5 py-2.5 rounded-full border border-[#FD4F00]/30 bg-[#FD4F00]/10 backdrop-blur-sm mb-10 hover:bg-[#FD4F00]/20 transition-colors">
             <span className="w-2 h-2 rounded-full bg-[#FD4F00] animate-pulse" />
             <span className="text-[#FD4F00] text-sm font-semibold tracking-widest uppercase">
-              <ScrambleText text="Web & Software Development" delay={0.2} duration={1} />
+            <ScrambleText text="Website & Web Development" delay={0.2} duration={1} />
             </span>
           </div>
 
           <div className="mb-8 w-full flex flex-col items-center">
             <h1 className="text-[clamp(2.8rem,6vw,6.5rem)] font-black leading-[1.05] tracking-[-0.04em] text-center">
-              <span className="block text-white">Web & Software</span>
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-[#FD4F00] via-[#ff6a2a] to-[#FD4F00] bg-[length:200%] animate-gradient">
-                Development Company
-              </span>
+             <span className="block text-white">Website</span>
+<span className="block text-transparent bg-clip-text bg-gradient-to-r from-[#FD4F00] via-[#ff6a2a] to-[#FD4F00] bg-[length:200%] animate-gradient">
+  Development Company
+</span>
             </h1>
           </div>
 
           <div className="flex flex-col items-center gap-8 max-w-3xl text-center">
             <p className="text-gray-400 text-lg md:text-xl leading-relaxed">
-              We build <Link href="/services/custom-software-development" className="text-white hover:text-[#FD4F00]">custom software</Link> and <Link href="/services/web-development-services" className="text-white hover:text-[#FD4F00]">high-performance web applications</Link> for startups and growing businesses — from SaaS products to eCommerce platforms and enterprise tools.
+           WTechVerce is a website development company and web development agency creating high-performance websites and web applications for startups and growing businesses. We provide custom web development services, responsive website development, and eCommerce website solutions tailored to your business goals.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center w-full sm:w-auto mt-4">
               <Button href="/contact" variant="primary" size="lg" filled>
@@ -186,7 +225,7 @@ export default function Home() {
           </div>
 
           <div className="flex flex-wrap justify-center gap-3 mt-16 max-w-4xl">
-            {["Custom Software", "Web Development", "Mobile App Development", "SaaS Development", "WordPress", "Ecommerce", "UI/UX Design", "Website Redesign"].map((tag) => (
+          {["Website Development", "Web Development", "Custom Web Development", "Web Applications", "WordPress Development", "Ecommerce Web Development", "Website Design", "Website Redesign"].map((tag) => (
               <span
                 key={tag}
                 className="px-4 py-2 rounded-full border border-white/10 bg-white/5 text-white/60 text-sm font-medium backdrop-blur-sm hover:border-[#FD4F00]/50 hover:text-[#FD4F00] hover:bg-[#FD4F00]/10 transition-all cursor-default"
@@ -199,7 +238,7 @@ export default function Home() {
 
         <div className="absolute bottom-0 left-0 w-full z-10 border-t border-white/8 py-4 bg-white/[0.02] backdrop-blur-sm">
           <MarqueeTicker
-            items={["CUSTOM SOFTWARE", "WEB DEVELOPMENT", "MOBILE APPS", "SAAS PLATFORMS", "UI/UX DESIGN", "ECOMMERCE", "WORDPRESS"]}
+          items={["WEBSITE DEVELOPMENT", "WEB DEVELOPMENT", "CUSTOM WEB DEVELOPMENT", "WEB APPLICATIONS", "E-COMMERCE DEVELOPMENT", "WORDPRESS DEVELOPMENT", "WEBSITE DESIGN"]}
             speed={30} itemClassName="text-white/40"
           />
         </div>
@@ -298,11 +337,11 @@ export default function Home() {
                 About WTechVerce
               </span>
               <TextRevealHeading as="h2" className="text-5xl md:text-6xl font-black leading-[1.05] text-white tracking-[-0.03em]">
-                Custom Web Development Solutions{" "}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FD4F00] to-[#ff8c42]">Crafted for Business Scaling</span>
+               Website Development Solutions{" "}
+<span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FD4F00] to-[#ff8c42]">Built for Growing Businesses</span>
               </TextRevealHeading>
               <p className="text-gray-400 text-lg leading-relaxed">
-                A true software development partner builds scalable, high-performance web applications so you don't have to hire and manage a massive in-house engineering team. We deliver custom SaaS, robust eCommerce, and flawless web architectures that solve real business bottlenecks.
+              WTechVerce is a website development company helping startups and growing businesses build professional, high-performance websites. As a web development agency, we provide custom web development services, responsive website solutions, and eCommerce website development tailored to your business goals. From business websites to complex web applications, we focus on creating digital experiences that support your growth.
               </p>
               <div className="flex gap-8 py-6 border-y border-white/6">
                 {[{ val: "150+", label: "Clients Served" }, { val: "$2M+", label: "Revenue Generated" }, { val: "4.9★", label: "Average Rating" }].map((s, i) => (
@@ -338,7 +377,7 @@ export default function Home() {
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#6C24FA]/25 bg-[#6C24FA]/10 text-[#6C24FA] text-xs font-bold uppercase tracking-widest mb-6">
                 Our Expertise
               </span>
-              <TextRevealHeading as="h2" className="text-5xl md:text-6xl font-black text-white tracking-[-0.03em]">Custom Web &amp; Software Development Services to <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#6C24FA] to-[#FD4F00]">Accelerate Growth</span></TextRevealHeading>
+             <TextRevealHeading as="h2" className="text-5xl md:text-6xl font-black text-white tracking-[-0.03em]">Website &amp; Web Development Services to <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#6C24FA] to-[#FD4F00]">Grow Your Business</span></TextRevealHeading>
             </div>
           </FadeIn>
 
@@ -349,7 +388,7 @@ export default function Home() {
                 <div className="absolute right-0 bottom-0 w-1/2 h-full opacity-30 group-hover:opacity-50 transition-opacity duration-500">
                   <img
                     src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80"
-                    alt="Custom Software Development"
+                  alt="Custom Web Development Services"
                     loading="lazy"
                     decoding="async"
                     className="w-full h-full object-cover"
@@ -360,20 +399,20 @@ export default function Home() {
                   <motion.div whileHover={{ scale: 1.1 }} className="w-14 h-14 rounded-2xl bg-[#FD4F00] flex items-center justify-center text-white mb-8 shadow-[0_0_30px_rgba(253,79,0,0.4)]">
                     <Cpu className="w-6 h-6" />
                   </motion.div>
-                  <h3 className="text-3xl font-black text-white mb-4">Custom Software Development</h3>
-                  <p className="text-gray-400 mb-8 leading-relaxed">Enterprise software systems, internal business automation tools, and resilient microservices built to scale without technical debt.</p>
-                  <PillBtn href="/services/custom-software-development"><span className="flex items-center gap-2">Explore Software Dev <ArrowRight className="w-4 h-4" /></span></PillBtn>
+                <h3 className="text-3xl font-black text-white mb-4">Custom Web Development Services</h3>
+                 <p className="text-gray-400 mb-8 leading-relaxed">We create custom websites and web applications with responsive layouts, reliable performance, and functionality tailored to your business requirements.</p>
+                 <PillBtn href="/services/web-development-services"><span className="flex items-center gap-2">Explore Web Development <ArrowRight className="w-4 h-4" /></span></PillBtn>
                 </div>
               </div>
             </FadeIn>
 
             {/* Web Dev card — with background image */}
             <FadeIn delay={0.1} className="md:col-span-4">
-              <a href="/services/web-development-services" className="block rounded-[2.5rem] relative overflow-hidden flex flex-col justify-end h-full min-h-[340px] group" aria-label="Custom Web Development Services">
+              <a href="/services/web-development-services" className="block rounded-[2.5rem] relative overflow-hidden flex flex-col justify-end h-full min-h-[340px] group" aria-label="Web Application Development Services">
                 {/* Background image */}
                 <img
                   src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=700&q=80"
-                  alt="Custom Web Development Services — WTechVerce"
+                 alt="Web Application Development Services — WTechVerce"
                   loading="lazy"
                   decoding="async"
                   className="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:opacity-70 group-hover:scale-105 transition-all duration-700"
@@ -385,18 +424,18 @@ export default function Home() {
                   <motion.div whileHover={{ scale: 1.1 }} className="w-14 h-14 rounded-2xl bg-white/20 backdrop-blur-md flex items-center justify-center text-white mb-6">
                     <Code className="w-6 h-6" />
                   </motion.div>
-                  <h3 className="text-3xl font-black text-white mb-3">Custom Web Development</h3>
-                  <p className="text-white/80 leading-relaxed text-sm">Fast, secure, mobile-first custom websites built to scale your business — never a bottleneck to your sales.</p>
+               <h3 className="text-3xl font-black text-white mb-3">Web Application Development</h3>
+               <p className="text-white/80 leading-relaxed text-sm">We build responsive, scalable web applications with intuitive interfaces and reliable functionality to support your business operations.</p>
                 </div>
               </a>
             </FadeIn>
 
             {/* Mobile App Development image card */}
             <FadeIn delay={0.15} className="md:col-span-4">
-              <a href="/services/mobile-app-development-services" className="block rounded-[2.5rem] bg-[#070D18] border border-white/5 relative overflow-hidden h-[360px] group hover:border-[#00B4D8]/30 transition-colors duration-500" aria-label="Custom Mobile App Development Services">
+          <a href="/services/wordpress-development-services" className="block rounded-[2.5rem] bg-[#070D18] border border-white/5 relative overflow-hidden h-[360px] group hover:border-[#00B4D8]/30 transition-colors duration-500" aria-label="WordPress Development Services">
                 <img
                   src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=600&q=80"
-                  alt="Custom Mobile App Development Services"
+              alt="WordPress Website Development Services"
                   loading="lazy"
                   decoding="async"
                   className="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:opacity-70 group-hover:scale-105 transition-all duration-700"
@@ -406,8 +445,8 @@ export default function Home() {
                   <div className="w-10 h-10 rounded-xl bg-[#00B4D8]/20 flex items-center justify-center text-[#00B4D8] mb-3">
                     <Smartphone className="w-5 h-5" />
                   </div>
-                  <h3 className="text-2xl font-black text-white mb-2">Mobile App Development</h3>
-                  <p className="text-gray-400 text-sm">Native iOS, Android, and cross-platform apps built with React Native and Flutter.</p>
+                <h3 className="text-2xl font-black text-white mb-2">WordPress Development</h3>
+             <p className="text-gray-400 text-sm">Professional WordPress website development, custom themes, and tailored website solutions for businesses.</p>
                 </div>
               </a>
             </FadeIn>
@@ -419,7 +458,7 @@ export default function Home() {
                 {/* Background image */}
                 <img
                   src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80"
-                  alt="SaaS Product Development"
+                alt="eCommerce Web Development Services"
                   loading="lazy"
                   decoding="async"
                   className="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:opacity-55 group-hover:scale-105 transition-all duration-700"
@@ -433,12 +472,12 @@ export default function Home() {
                       <Cloud className="w-7 h-7" />
                     </motion.div>
                     <div>
-                      <h3 className="text-2xl md:text-3xl font-black text-white mb-2">SaaS Product Development</h3>
-                      <p className="text-gray-300 text-base md:text-lg leading-relaxed max-w-xl">From multi-tenant databases and Stripe billing to rapid MVP sprints — we engineer subscription products built to scale revenue.</p>
+                     <h3 className="text-2xl md:text-3xl font-black text-white mb-2">eCommerce Web Development</h3>
+                    <p className="text-gray-300 text-base md:text-lg leading-relaxed max-w-xl">We create eCommerce websites with user-friendly shopping experiences, streamlined product pages, and secure checkout functionality to help businesses sell online.</p>
                     </div>
                   </div>
                   <div className="mt-6 sm:mt-0">
-                    <PillBtn href="/services/saas-development-company"><span className="flex items-center gap-2">Explore SaaS Dev <ArrowRight className="w-4 h-4" /></span></PillBtn>
+                 <PillBtn href="/services/ecommerce-development-services"><span className="flex items-center gap-2">Explore eCommerce Development <ArrowRight className="w-4 h-4" /></span></PillBtn>
                   </div>
                 </div>
               </div>
@@ -461,7 +500,7 @@ export default function Home() {
               <div className="rounded-[2.5rem] overflow-hidden border border-white/8">
                 <img
                   src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=900&q=80"
-                  alt="Why WTechVerce"
+                  alt="WTechVerce Website Development Team"
                   loading="lazy"
                   decoding="async"
                   className="w-full h-auto object-cover"
@@ -484,15 +523,15 @@ export default function Home() {
             <div>
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/5 text-white text-xs font-bold uppercase tracking-widest mb-7">Why Choose Us</span>
               <TextRevealHeading as="h2" className="text-5xl font-black text-white leading-tight tracking-[-0.03em] mb-10">
-                Why Tech Startups and Enterprises Trust{" "}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FD4F00] to-[#6C24FA]">WTechVerce</span>
+           Why Businesses Choose Our{" "}
+<span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FD4F00] to-[#6C24FA]">Website Development Company</span>
               </TextRevealHeading>
               <div className="space-y-6 mb-10">
                 {[
-                  { title: "Engineering Excellence", desc: "Hand-crafted codebases built with Next.js, React, Node.js, and TypeScript — zero bloated templates." },
-                  { title: "Flexible Engagement Models", desc: "Dedicated developer pods, turnkey sprint delivery, or MVP launches tailored to your roadmap." },
-                  { title: "Dedicated Technical Leads", desc: "Direct collaboration with senior engineers who understand your system architecture inside-out." },
-                  { title: "Built for Production Scale", desc: "Engineered from day one for cloud reliability, enterprise security, and strong Core Web Vitals performance." },
+                 { title: "Custom Website Development", desc: "We create professional websites tailored to your brand, business goals, and audience, with responsive layouts and user-friendly experiences." },
+                { title: "Flexible Engagement Models", desc: "From new website projects to redesigns and ongoing improvements, we offer flexible website development solutions that fit your business requirements." },
+                 { title: "Responsive Web Development", desc: "We build websites that deliver consistent browsing experiences across desktops, tablets, and mobile devices, helping visitors navigate your business with ease." },
+                { title: "Performance-Focused Websites", desc: "Our websites focus on fast loading, clean page structures, smooth navigation, and reliable functionality to create a better experience for your visitors." },
                 ].map((item, i) => (
                   <motion.div key={i} initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: i * 0.08 }} className="flex gap-4 items-start">
                     <div className="mt-1 w-6 h-6 rounded-full bg-[#6C24FA]/20 flex items-center justify-center text-[#6C24FA] shrink-0">
@@ -506,8 +545,8 @@ export default function Home() {
                 ))}
               </div>
               <div className="p-8 rounded-3xl bg-[#0A0F1A]/80 backdrop-blur-xl border border-[#FD4F00]/25 shadow-[0_0_50px_rgba(253,79,0,0.08)]">
-                <p className="text-white text-base leading-relaxed italic mb-3">"Our previous agency built bloated code we couldn't scale or maintain."</p>
-                <span className="text-[#FD4F00] font-bold text-sm not-italic">— We engineer clean, documented software architectures built for enterprise scale.</span>
+                <p className="text-white text-base leading-relaxed italic mb-3">"Your website is often the first impression customers have of your business. Make it count with a professional online presence."</p>
+                <span className="text-[#FD4F00] font-bold text-sm not-italic">— WTechVerce creates high-performance websites designed around your business goals and customer experience.</span>
               </div>
             </div>
           </FadeIn>
@@ -545,19 +584,39 @@ export default function Home() {
 
 
         <div className="max-w-7xl mx-auto px-6 md:px-12 mb-10 flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4">
-          <FadeIn><TextRevealHeading as="h2" className="text-4xl sm:text-5xl font-black text-white">Portfolio</TextRevealHeading></FadeIn>
+         <FadeIn><TextRevealHeading as="h2" className="text-4xl sm:text-5xl font-black text-white">Website Development Portfolio</TextRevealHeading></FadeIn>
           <div className="shrink-0">
             <PillBtn href="/portfolio"><span className="flex items-center gap-2">View All <ArrowRight className="w-4 h-4" /></span></PillBtn>
           </div>
         </div>
 
         <div className="flex gap-6 px-6 md:px-12 pb-20 overflow-x-auto snap-x snap-mandatory no-scrollbar">
-          {[
-            { img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=80", title: "Custom SaaS Platform", cat: "SaaS & Node.js", color: "#6C24FA" },
-            { img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80", title: "Real Estate Web Portal", cat: "Next.js & PostgreSQL", color: "#FD4F00" },
-            { img: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=80", title: "Headless Shopify Storefront", cat: "eCommerce Engineering", color: "#6C24FA" },
-            { img: "https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=700&q=80", title: "Gym Operations Software", cat: "Custom Software", color: "#FD4F00" },
-          ].map((item, i) => (
+         {[
+  {
+    img: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=800&q=80",
+    title: "WordPress Business Website Development",
+    cat: "WordPress & SEO",
+    color: "#6C24FA"
+  },
+  {
+    img: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80",
+    title: "Ecommerce Website Development",
+    cat: "Ecommerce Development",
+    color: "#FD4F00"
+  },
+  {
+    img: "https://images.unsplash.com/photo-1582407947304-fd86f28320be?auto=format&fit=crop&w=800&q=80",
+    title: "Custom Real Estate Web Application",
+    cat: "Web Application",
+    color: "#6C24FA"
+  },
+  {
+    img: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80",
+    title: "Restaurant Food Ordering System",
+    cat: "Web App",
+    color: "#FD4F00"
+  },
+].map((item, i) => (
             <motion.div key={i} initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: i * 0.1 }}
               className="min-w-[340px] md:min-w-[460px] snap-center group cursor-pointer shrink-0">
               <div className="rounded-[2rem] overflow-hidden border border-white/5 bg-[#0A0F1A] aspect-[4/3] relative mb-5">
@@ -596,12 +655,12 @@ export default function Home() {
         </div>
 
         <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-4 gap-5">
-          {[
-            { num: "01", title: "Architecture Discovery", desc: "We analyze business logic, user flows, database models, and technical requirements to define a risk-free engineering scope.", icon: <Search className="w-6 h-6" />, color: "#FD4F00" },
-            { num: "02", title: "System Blueprint", desc: "Detailed system architecture, schema design, API specifications, and sprint milestones before writing a line of code.", icon: <Target className="w-6 h-6" />, color: "#6C24FA" },
-            { num: "03", title: "Agile Development", desc: "Our engineers build your software in transparent bi-weekly sprints with continuous integration and code review.", icon: <Code className="w-6 h-6" />, color: "#FD4F00" },
-            { num: "04", title: "QA & Deployment", desc: "Automated regression testing, load testing, security audits, and zero-downtime cloud production deployment.", icon: <Star className="w-6 h-6" />, color: "#6C24FA" },
-          ].map((step, i) => (
+        {[
+  { num: "01", title: "Website Planning", desc: "We understand your business goals, target audience, website requirements, and page structure to establish a clear development plan.", icon: <Search className="w-6 h-6" />, color: "#FD4F00" },
+  { num: "02", title: "Website Design", desc: "We create user-friendly website layouts with clear navigation, responsive design, and visual elements aligned with your brand identity.", icon: <Target className="w-6 h-6" />, color: "#6C24FA" },
+  { num: "03", title: "Website Development", desc: "Our team builds your website with clean code, responsive layouts, functional features, and a consistent experience across devices.", icon: <Code className="w-6 h-6" />, color: "#FD4F00" },
+  { num: "04", title: "Testing & Launch", desc: "We review website functionality, test responsive layouts, check performance, and prepare your website for a smooth launch.", icon: <Star className="w-6 h-6" />, color: "#6C24FA" },
+].map((step, i) => (
             <motion.div key={i}
               initial={{ opacity: 0, y: 60 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -742,6 +801,81 @@ export default function Home() {
                 </div>
               </div>
             </FadeIn>
+
+{/* LoadBoardTruck card — full bleed premium */}
+<FadeIn delay={0.15} direction="left">
+  <div
+    className="relative rounded-[2rem] overflow-hidden group cursor-pointer h-[540px]"
+    style={{ background: "linear-gradient(135deg, #070D18 0%, #171027 100%)" }}
+  >
+    {/* Ambient glows */}
+    <div className="absolute -top-20 -right-20 w-80 h-80 bg-[#FD4F00]/25 rounded-full blur-[100px] pointer-events-none group-hover:bg-[#FD4F00]/40 transition-all duration-700" />
+    <div className="absolute -bottom-20 -left-20 w-60 h-60 bg-[#6C24FA]/20 rounded-full blur-[80px] pointer-events-none" />
+
+    {/* Full-bleed image */}
+    <div className="absolute inset-0 overflow-hidden rounded-[2rem]">
+      <img
+        src="/loadboardtruck-img.png"
+        alt="LoadBoardTruck freight load board platform"
+        loading="lazy"
+        decoding="async"
+        className="w-full h-full object-cover object-top opacity-30 group-hover:opacity-45 group-hover:scale-105 transition-all duration-700"
+      />
+      <div
+        className="absolute inset-0"
+        style={{ background: "linear-gradient(to top, #070D18 40%, transparent 100%)" }}
+      />
+    </div>
+
+    {/* Content */}
+    <div className="absolute inset-0 flex flex-col justify-between p-8 z-10">
+      {/* Top badges */}
+      <div className="flex items-start justify-between">
+        <span className="text-[10px] font-black uppercase tracking-[0.3em] text-white/40">
+          Case Study 03
+        </span>
+        <div className="flex gap-2">
+          <span className="px-3 py-1.5 bg-[#FD4F00] text-white text-[10px] font-black rounded-full uppercase tracking-widest shadow-[0_0_20px_rgba(253,79,0,0.5)]">
+            Web App
+          </span>
+          <span className="px-3 py-1.5 bg-white/10 backdrop-blur-sm border border-white/20 text-white text-[10px] font-black rounded-full uppercase tracking-widest">
+            Logistics
+          </span>
+        </div>
+      </div>
+
+      {/* Bottom content */}
+      <div>
+        <h3 className="text-4xl font-black text-white mb-2 group-hover:text-[#FD4F00] transition-colors duration-500">
+          LoadBoardTruck.com
+        </h3>
+
+        <p className="text-white/50 text-sm mb-6 leading-relaxed">
+          A freight load board platform designed to connect brokers, carriers, and dispatchers through a streamlined logistics experience.
+        </p>
+
+        {/* Platform features */}
+        <div className="grid grid-cols-3 gap-4 pt-6 border-t border-white/10">
+          {[
+            ["Loads", "Load Board"],
+            ["Freight", "Connections"],
+            ["Roles", "User Workflows"],
+          ].map(([val, label]) => (
+            <div key={label} className="text-center">
+              <div className="text-xl md:text-2xl font-black text-white mb-1 group-hover:text-[#FD4F00] transition-colors duration-300">
+                {val}
+              </div>
+              <div className="text-white/40 text-[10px] uppercase tracking-widest font-bold">
+                {label}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </div>
+</FadeIn>
+
           </div>
 
           <FadeIn delay={0.15}>
