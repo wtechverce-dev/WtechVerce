@@ -20,12 +20,12 @@ const syne = Syne({
 export const metadata: Metadata = {
   // 🚀 Core SEO 🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀
   metadataBase: new URL("https://wtechverce.com"),
-  title: {
-    default: "Custom Web & Software Development Company | WTechVerce",
-    template: "%s | WTechVerce",
-  },
-  description:
-    "WTechVerce is a software development company building custom web applications, mobile apps, and scalable SaaS platforms for global brands.",
+ title: {
+  default: "Website Development Company | WTechVerce",
+  template: "%s | WTechVerce",
+},
+ description:
+  "WTechVerce is a website development company and web development agency offering custom web development services and eCommerce web development projects.",
   keywords: [
     "custom web development agency",
     "custom mobile app development services",
@@ -58,9 +58,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://wtechverce.com",
     siteName: "WTechVerce",
-    title: "Custom Web & Software Development Company | WTechVerce",
-    description:
-    "WTechVerce is a software development company building custom web applications, mobile apps, and scalable SaaS platforms for global brands.",
+   title: "Website Development Company | WTechVerce",
+description:
+  "WTechVerce is a website development company and web development agency offering custom web development, responsive websites, and eCommerce solutions.",
     images: [
       {
         url: "/og-image.png",
@@ -77,9 +77,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@wtechverce",
     creator: "@wtechverce",
-    title: "Custom Web & Software Development Company | WTechVerce",
-    description:
-    "WTechVerce is a software development company building custom web applications, mobile apps, and scalable SaaS platforms for global brands.",
+   title: "Website Development Company | WTechVerce",
+description:
+  "WTechVerce is a website development company and web development agency offering custom web development, responsive websites, and eCommerce solutions.",
     images: ["/og-image.png"],
   },
 

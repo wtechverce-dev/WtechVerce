@@ -83,37 +83,38 @@ function PillBtn({ href, children, filled = false }: { href: string; children: R
 const faqs = [
   {
     q: "What Does a Website Development Company Do?",
-    a: "A website development company plans, designs, and builds websites that help businesses establish their online presence. WTechVerce develops professional business websites, custom websites, responsive web experiences, and eCommerce solutions based on each client's goals and requirements."
+    a: "A website development company plans, designs, and builds websites that help businesses establish and grow their online presence. WTechVerce is a website development company and web development agency creating professional business websites, custom websites, responsive web experiences, and eCommerce solutions tailored to each client's goals and requirements."
   },
   {
     q: "What Website Development Services Does WTechVerce Offer?",
-    a: "WTechVerce provides website design and development services, custom web development, responsive website development, WordPress development, and eCommerce website development. We also help businesses improve existing websites through redesigns, updates, and ongoing changes."
+    a: "WTechVerce provides website design and development services, custom web development services, WordPress development, and eCommerce website development. We also help businesses improve existing websites through redesigns, content updates, functionality improvements, and ongoing website changes."
   },
   {
     q: "Do You Provide Custom Website Development Services?",
-    a: "Yes. We provide custom website development services tailored to your business, brand, and functional requirements. Whether you need a new business website or a custom web application, our team works around your project goals rather than relying on a one-size-fits-all solution."
+    a: "Yes. WTechVerce provides custom website development services tailored to your business, brand, and functional requirements. Our custom web development solutions include business websites and web applications designed around your project goals, user needs, and specific functionality requirements."
   },
   {
     q: "Can You Redesign or Update an Existing Website?",
-    a: "Yes. WTechVerce can redesign existing websites, update website content, improve layouts, make requested changes, and add or refine functionality. Whether your website needs a visual refresh or specific improvements, we can work with your existing website requirements."
+    a: "Yes. WTechVerce can redesign existing websites, update website content, improve layouts, make requested changes, and add or refine functionality. Whether your website needs a visual refresh, better user experience, or specific improvements, we can work with your existing website and project requirements."
   },
   {
     q: "Do You Build eCommerce Websites?",
-    a: "Yes. We develop eCommerce websites for businesses that want to sell products online. Our eCommerce solutions include Shopify and WooCommerce development, product pages, shopping experiences, and checkout functionality tailored to your business needs."
+    a: "Yes. WTechVerce is an ecommerce web development company helping businesses build professional online stores. Our eCommerce web development solutions include Shopify and WooCommerce development, product pages, user-friendly shopping experiences, and checkout functionality tailored to your business needs."
   },
   {
     q: "Do You Offer WordPress Website Development?",
-    a: "Yes. WTechVerce provides WordPress website development for businesses that need professional, manageable websites. We can create custom WordPress websites and tailor existing WordPress websites to your design and functionality requirements."
+    a: "Yes. WTechVerce is a WordPress website development company and WordPress web development agency providing professional, manageable WordPress websites for businesses. We create custom WordPress websites, develop tailored themes, and improve existing websites according to your design and functionality requirements."
   },
   {
     q: "Do You Build Responsive Websites?",
-    a: "Yes. We provide responsive web development to make websites work smoothly across desktops, tablets, and mobile devices. We focus on adaptable layouts, clear navigation, and consistent user experiences across different screen sizes."
+    a: "Yes. WTechVerce builds websites that work smoothly across desktops, tablets, and mobile devices. Our website development services focus on adaptable layouts, clear navigation, consistent user experiences, and reliable functionality across different screen sizes."
   },
   {
     q: "How Much Do Custom Website Development Services Cost?",
-    a: "The cost depends on your website's size, design requirements, functionality, integrations, and overall project scope. Contact WTechVerce with your requirements to discuss a suitable solution and project estimate."
+    a: "The cost of custom website development services depends on your website's size, design requirements, functionality, integrations, and overall project scope. Contact WTechVerce with your requirements to discuss a suitable website solution and project estimate."
   }
 ];
+
 
 function FAQItem({ faq, index }: { faq: { q: string; a: string }; index: number }) {
   const [open, setOpen] = useState(false);
@@ -341,7 +342,7 @@ export default function Home() {
 <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FD4F00] to-[#ff8c42]">Built for Growing Businesses</span>
               </TextRevealHeading>
               <p className="text-gray-400 text-lg leading-relaxed">
-              WTechVerce is a website development company helping startups and growing businesses build professional, high-performance websites. As a web development agency, we provide custom web development services, responsive website solutions, and eCommerce website development tailored to your business goals. From business websites to complex web applications, we focus on creating digital experiences that support your growth.
+              WTechVerce is a website development company helping startups and growing businesses build professional, high-performance websites. As a web development agency, we provide custom web development services and custom website development services, including responsive website solutions and eCommerce website development. Our website design and development services cover business websites, WordPress websites, and tailored web applications built around your business goals.
               </p>
               <div className="flex gap-8 py-6 border-y border-white/6">
                 {[{ val: "150+", label: "Clients Served" }, { val: "$2M+", label: "Revenue Generated" }, { val: "4.9★", label: "Average Rating" }].map((s, i) => (
@@ -446,7 +447,7 @@ export default function Home() {
                     <Smartphone className="w-5 h-5" />
                   </div>
                 <h3 className="text-2xl font-black text-white mb-2">WordPress Development</h3>
-             <p className="text-gray-400 text-sm">Professional WordPress website development, custom themes, and tailored website solutions for businesses.</p>
+             <p className="text-gray-400 text-sm">We provide professional WordPress website development as a WordPress web development agency, creating custom WordPress websites, tailored themes, and responsive website solutions that meet your business requirements.</p>
                 </div>
               </a>
             </FadeIn>
@@ -473,7 +474,7 @@ export default function Home() {
                     </motion.div>
                     <div>
                      <h3 className="text-2xl md:text-3xl font-black text-white mb-2">eCommerce Web Development</h3>
-                    <p className="text-gray-300 text-base md:text-lg leading-relaxed max-w-xl">We create eCommerce websites with user-friendly shopping experiences, streamlined product pages, and secure checkout functionality to help businesses sell online.</p>
+                    <p className="text-gray-300 text-base md:text-lg leading-relaxed max-w-xl">As an ecommerce web development company, WTechVerce builds professional eCommerce websites with user-friendly shopping experiences, streamlined product pages, and secure checkout functionality to help businesses grow their online stores.</p>
                     </div>
                   </div>
                   <div className="mt-6 sm:mt-0">
