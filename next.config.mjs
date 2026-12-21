@@ -100,6 +100,11 @@ const nextConfig = {
         destination: '/services/web-development-services',
         permanent: true,
       },
+      {
+        source: '/blog/what-is-custom-software-development',
+        destination: '/services/custom-software-development',
+        permanent: true,
+      },
     ];
   },
 

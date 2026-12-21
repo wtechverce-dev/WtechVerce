@@ -161,8 +161,8 @@ export default function CustomSoftwareDevelopmentService() {
             <Button href="/contact" variant="primary" size="lg" filled>
               Scope Your Software Project <ArrowRight className="w-5 h-5 ml-2" aria-hidden="true" />
             </Button>
-            <Button href="/blog/what-is-custom-software-development" variant="outline" size="lg">
-              Read Process &amp; 2026 Cost Guide
+            <Button href="/process" variant="outline" size="lg">
+              Explore Our Development Process
             </Button>
           </div>
         </div>
@@ -427,22 +427,6 @@ export default function CustomSoftwareDevelopmentService() {
               </span>
             </Link>
           </div>
-        </div>
-
-        {/* EDUCATIONAL RESOURCE BRIDGE */}
-        <div className="bg-[#0A0F1A] border border-white/10 rounded-3xl p-8 md:p-12 mb-32 flex flex-col md:flex-row items-center justify-between gap-8">
-          <div className="max-w-2xl">
-            <span className="text-xs uppercase tracking-widest text-[#6C24FA] font-bold block mb-2">Authoritative Guide</span>
-            <h3 className="text-2xl md:text-3xl font-black text-white mb-3">
-              What Is Custom Software Development? Process &amp; 2026 Costs
-            </h3>
-            <p className="text-gray-400 text-sm md:text-base leading-relaxed">
-              Explore our comprehensive breakdown of the custom software development process, Build vs. Buy evaluation matrices, custom software engineering methodologies, and realistic 2026 software budgets.
-            </p>
-          </div>
-          <Button href="/blog/what-is-custom-software-development" variant="outline" size="md" className="shrink-0">
-            Read Complete Guide <ArrowRight className="w-4 h-4 ml-2" aria-hidden="true" />
-          </Button>
         </div>
 
         {/* FAQ */}

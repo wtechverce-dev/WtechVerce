@@ -27,7 +27,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Blog Hub & Pillar Guides
     { route: "/blog", changeFrequency: "weekly", priority: 0.8 },
-    { route: "/blog/what-is-custom-software-development", changeFrequency: "weekly", priority: 0.85 },
     { route: "/blog/custom-website-development-cost", changeFrequency: "weekly", priority: 0.85 },
     { route: "/blog/wordpress-vs-custom-website", changeFrequency: "weekly", priority: 0.85 },
     { route: "/blog/website-development-cost-pakistan-2026", changeFrequency: "monthly", priority: 0.8 },

@@ -31,13 +31,6 @@ const posts = [
     category: "Web Development"
   },
   {
-    title: "What Is Custom Software Development? Complete Guide 2026",
-    slug: "what-is-custom-software-development",
-    excerpt: "Learn what custom software development is, how it works, what it costs, and when your business should invest in building custom software.",
-    date: "Sep 17, 2026",
-    category: "Software Development"
-  },
-  {
     title: "WordPress vs Custom Website: Which Is Better for Your Business?",
     slug: "wordpress-vs-custom-website",
     excerpt: "A complete 2026 comparison — speed, SEO, cost, and scalability. Find out which platform is right for your business goals.",

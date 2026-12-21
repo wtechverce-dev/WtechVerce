@@ -206,7 +206,7 @@ export default function BlogPostWpVsCustom() {
           <div className="grid sm:grid-cols-2 gap-4">
             {[
               { title: "How Much Does Custom Website Development Cost?", href: "/blog/custom-website-development-cost" },
-              { title: "What Is Custom Software Development? Complete Guide", href: "/blog/what-is-custom-software-development" },
+              { title: "Website Development Cost in Pakistan (2026 Guide)", href: "/blog/website-development-cost-pakistan-2026" },
             ].map((link) => (
               <Link key={link.href} href={link.href} className="bg-[#0A0F1A] border border-white/5 hover:border-white/20 rounded-xl p-4 flex items-center gap-3 transition-all group">
                 <ArrowRight className="w-4 h-4 text-[#FD4F00] shrink-0 group-hover:translate-x-1 transition-transform" />
