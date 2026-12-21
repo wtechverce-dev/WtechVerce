@@ -102,6 +102,8 @@ export default function Footer() {
                 {[
                   ["Services Hub", "/services"],
                   ["Portfolio", "/portfolio"],
+                  ["Our Team", "/#team"],
+                  ["Founder & CEO", "/founder"],
                   ["Process", "/process"],
                   ["Blog", "/blog"],
                   ["Pakistan Agency", "/web-development-company-pakistan"],

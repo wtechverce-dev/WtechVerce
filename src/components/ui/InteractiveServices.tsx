@@ -42,7 +42,7 @@ export function InteractiveServices() {
   return (
     <section
       ref={sectionRef}
-      className={`py-20 md:py-32 bg-[#070D18] relative overflow-hidden ${!isTouchDevice ? "cursor-none" : ""}`}
+      className={`py-24 bg-[#070D18] relative overflow-hidden ${!isTouchDevice ? "cursor-none" : ""}`}
       onMouseEnter={() => !isTouchDevice && setIsHoveringSection(true)}
       onMouseLeave={() => {
         setIsHoveringSection(false);

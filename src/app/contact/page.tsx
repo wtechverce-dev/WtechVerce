@@ -117,7 +117,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <p className="text-xs text-gray-500 mb-0.5">Email</p>
-                    <p className="text-white font-medium text-sm group-hover:text-[#FF6B00] transition-colors">wtechverce.io@gmail.com</p>
+                    <p className="text-white font-medium text-sm group-hover:text-[#FF6B00] transition-colors">hello@wtechverce.com</p>
                   </div>
                 </a>
               </div>

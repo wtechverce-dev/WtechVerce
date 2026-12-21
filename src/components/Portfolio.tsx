@@ -8,13 +8,13 @@ const projects = [
   {
     title: "LeadStonk.com",
     category: "B2B Lead Generation",
-    image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&q=80",
+    image: "/projects/case-leadstonk.jpg",
     color: "from-[var(--color-w-purple)] to-transparent",
   },
   {
     title: "SmileCare Dental",
     category: "Dentist Clinic",
-    image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&q=80",
+    image: "/projects/dental.jpg",
     color: "from-[var(--color-w-orange)] to-transparent",
   },
   {
@@ -26,7 +26,7 @@ const projects = [
   {
     title: "Elite Real Estate",
     category: "Real Estate",
-    image: "https://images.unsplash.com/photo-1582407947304-fd86f28320be?auto=format&fit=crop&q=80",
+    image: "/projects/real-estate-app.jpg",
     color: "from-[#8A2BE2] to-transparent",
   },
 ];

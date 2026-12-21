@@ -84,9 +84,9 @@ export function ImageMarqueeSection() {
   return (
     <section
       ref={sectionRef}
-      className="py-32 bg-[#02050A] overflow-hidden flex flex-col items-center border-y border-white/5 relative z-10"
+      className="py-24 bg-[#02050A] overflow-hidden flex flex-col items-center border-y border-white/5 relative z-10"
     >
-      <div className="max-w-4xl mx-auto px-6 text-center mb-10 relative z-10">
+      <div className="w-full max-w-7xl mx-auto px-6 md:px-12 text-center mb-10 relative z-10">
         <h2 className="text-5xl md:text-[6rem] font-medium tracking-tighter text-white leading-[1]">
           Good design <br /> makes life better.
         </h2>
@@ -106,7 +106,7 @@ export function ImageMarqueeSection() {
                 ref={(el) => {
                   cardsRef.current[i] = el;
                 }}
-                className="w-full h-full rounded-[2rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.15)] bg-white/5 border border-white/10"
+                className="relative w-full h-full rounded-[2rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.15)] bg-white/5 border border-white/10"
                 style={{ willChange: "transform" }}
               >
                 <Image

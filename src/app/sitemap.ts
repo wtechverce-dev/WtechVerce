@@ -42,6 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: "/portfolio/restaurant-ordering-system", changeFrequency: "monthly", priority: 0.8 },
 
     // Company Pages
+    { route: "/founder", changeFrequency: "monthly", priority: 0.85 },
     { route: "/process", changeFrequency: "monthly", priority: 0.7 },
     { route: "/contact", changeFrequency: "monthly", priority: 0.7 },
   ];

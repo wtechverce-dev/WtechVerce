@@ -22,6 +22,8 @@ const servicesList = [
 const navLinks = [
   { label: "Services", href: "/services", hasMegaMenu: true },
   { label: "Portfolio", href: "/portfolio" },
+  { label: "Team", href: "/#team" },
+  { label: "Founder", href: "/founder" },
   { label: "Process", href: "/process" },
   { label: "Contact", href: "/contact" },
 ];
@@ -48,7 +50,7 @@ export default function Navbar() {
         className={`w-full transition-all duration-700 flex items-center justify-between ${
           isScrolled
             ? "max-w-6xl bg-[#02050A]/85 backdrop-blur-3xl border border-white/10 rounded-full px-8 py-3 shadow-[0_20px_40px_rgba(0,0,0,0.5)]"
-            : "max-w-7xl bg-transparent px-4 md:px-8 py-2"
+            : "max-w-7xl bg-transparent px-6 md:px-12 py-2"
         }`}
       >
         {/* Brand / Logo */}
@@ -65,9 +67,11 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop Links (Center) */}
-        <nav className="hidden md:flex items-center gap-2 md:gap-4" onMouseLeave={() => setHoveredLink(null)}>
+        <nav className="hidden lg:flex items-center gap-1 xl:gap-2" onMouseLeave={() => setHoveredLink(null)}>
           {navLinks.map((link) => {
-            const isActive = pathname === link.href || (link.hasMegaMenu && pathname.startsWith("/services/"));
+            const isActive =
+              !link.href.includes("#") &&
+              (pathname === link.href || (link.hasMegaMenu && pathname.startsWith("/services/")));
             const isHovered = hoveredLink === link.label;
 
             return (
@@ -78,7 +82,7 @@ export default function Navbar() {
               >
                 <Link
                   href={link.href}
-                  className={`relative px-5 py-2.5 flex items-center gap-1 rounded-full text-sm font-medium tracking-wide transition-colors duration-300 z-10 ${
+                  className={`relative px-3 lg:px-4 py-2.5 flex items-center gap-1 rounded-full text-sm font-medium tracking-wide whitespace-nowrap transition-colors duration-300 z-10 ${
                     isActive || isHovered ? "text-white" : "text-white/60 hover:text-white"
                   }`}
                 >
@@ -137,15 +141,15 @@ export default function Navbar() {
         </nav>
 
         {/* CTA Button */}
-        <div className="hidden md:block shrink-0">
-          <Button href="/contact" variant="primary" size="sm" className="!py-3 !px-8 !text-sm">
+        <div className="hidden lg:block shrink-0">
+          <Button href="/contact" variant="primary" size="sm" className="!py-3 !px-7 !text-sm whitespace-nowrap">
             Start Project →
           </Button>
         </div>
 
         {/* Mobile Toggle */}
         <button
-          className="md:hidden relative z-50 text-white w-10 h-10 flex items-center justify-center rounded-full bg-white/10 border border-white/20 backdrop-blur-md"
+          className="lg:hidden relative z-50 text-white w-10 h-10 flex items-center justify-center rounded-full bg-white/10 border border-white/20 backdrop-blur-md"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           aria-label="Toggle menu"
         >
@@ -161,7 +165,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0, filter: "blur(0px)", scale: 1 }}
             exit={{ opacity: 0, y: -20, filter: "blur(10px)", scale: 0.95 }}
             transition={{ duration: 0.3, ease: "easeOut" }}
-            className="fixed inset-x-4 top-24 z-40 bg-[#07091A]/95 backdrop-blur-3xl border border-white/10 rounded-[2rem] p-6 shadow-[0_40px_80px_rgba(0,0,0,0.8)] md:hidden overflow-y-auto max-h-[80vh]"
+            className="fixed inset-x-4 top-24 z-40 bg-[#07091A]/95 backdrop-blur-3xl border border-white/10 rounded-[2rem] p-6 shadow-[0_40px_80px_rgba(0,0,0,0.8)] lg:hidden overflow-y-auto max-h-[80vh]"
           >
             {/* Ambient glow inside menu */}
             <div className="absolute top-0 right-0 w-40 h-40 bg-[#FD4F00]/15 rounded-full blur-[60px] pointer-events-none" />

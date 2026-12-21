@@ -53,15 +53,26 @@ export default function SmoothScroll({ children }: { children: React.ReactNode }
     };
   }, []);
 
-  // On route change, reset scroll position immediately & re-sync ScrollTrigger
+  // On route change, honor hash anchor or reset scroll position immediately & re-sync ScrollTrigger
   useEffect(() => {
-    if (lenisRef.current) {
-      lenisRef.current.scrollTo(0, { immediate: true });
-      const timer = setTimeout(() => {
-        ScrollTrigger.refresh();
-      }, 100);
-      return () => clearTimeout(timer);
-    }
+    const lenis = lenisRef.current;
+    if (!lenis) return;
+
+    const hash = window.location.hash;
+    const timer = setTimeout(() => {
+      if (hash) {
+        const target = document.querySelector<HTMLElement>(hash);
+        if (target) {
+          lenis.scrollTo(target, { offset: -20 });
+          ScrollTrigger.refresh();
+          return;
+        }
+      }
+      lenis.scrollTo(0, { immediate: true });
+      ScrollTrigger.refresh();
+    }, 120);
+
+    return () => clearTimeout(timer);
   }, [pathname]);
 
   return <>{children}</>;

@@ -19,7 +19,7 @@ const projects = [
     tags: ["Next.js", "Node.js", "MongoDB", "Stripe"],
     gradient: "from-[#FD4F00]/30 to-[#6C24FA]/20",
     border: "#FD4F00",
-    image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=80",
+    image: "/projects/custom-saas.jpg",
     featured: true,
   },
   {
@@ -30,7 +30,7 @@ const projects = [
     tags: ["WordPress", "Local SEO", "Custom Theme"],
     gradient: "from-[#6C24FA]/30 to-[#FD4F00]/20",
     border: "#6C24FA",
-    image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=800&q=80",
+    image: "/projects/wordpress-business.jpg",
     featured: true,
   },
   {
@@ -41,7 +41,7 @@ const projects = [
     tags: ["Shopify", "React", "CRO"],
     gradient: "from-[#FF8833]/20 to-[#6B21A8]/20",
     border: "#FF8833",
-    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80",
+    image: "/projects/ecommerce-website.jpg",
     featured: false,
   },
   {
@@ -52,7 +52,7 @@ const projects = [
     tags: ["React", "PostgreSQL", "AWS"],
     gradient: "from-[#6B21A8]/20 to-[#FD4F00]/20",
     border: "#6B21A8",
-    image: "https://images.unsplash.com/photo-1582407947304-fd86f28320be?auto=format&fit=crop&w=800&q=80",
+    image: "/projects/real-estate-app.jpg",
     featured: false,
   },
   {
@@ -74,7 +74,7 @@ const projects = [
     tags: ["Next.js", "Node.js", "Socket.io"],
     gradient: "from-[#6C24FA]/20 to-[#FF8833]/20",
     border: "#6C24FA",
-    image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80",
+    image: "/projects/restaurant-ordering.jpg",
     featured: false,
   },
 ];
@@ -131,8 +131,8 @@ export default function PortfolioPage() {
                 className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
                 style={{ backgroundImage: `url(${project.image})` }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/60 to-transparent" />
-              <div className={`absolute inset-0 bg-gradient-to-br ${project.gradient} opacity-40 group-hover:opacity-60 transition-opacity duration-500`} />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/45 to-transparent" />
+              <div className={`absolute inset-0 bg-gradient-to-br ${project.gradient} opacity-20 group-hover:opacity-35 transition-opacity duration-500`} />
 
               <div className="absolute inset-0 p-8 flex flex-col justify-end">
                 <div className="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
@@ -179,7 +179,7 @@ export default function PortfolioPage() {
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
                   style={{ backgroundImage: `url(${project.image})` }}
                 />
-                <div className={`absolute inset-0 bg-gradient-to-br ${project.gradient}`} />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a]/60 via-transparent to-transparent" />
               </div>
 
               <div className="p-6">

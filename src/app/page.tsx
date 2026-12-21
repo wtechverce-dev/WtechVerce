@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRef, useState, useEffect } from "react";
 import GSAPScrollAnimations from "@/components/ui/GSAPScrollAnimations";
 import HeroBackground from "@/components/ui/HeroBackground";
+import HeroSideAnimations from "@/components/ui/HeroSideAnimations";
 import MarqueeTicker from "@/components/ui/MarqueeTicker";
 import NoiseTexture from "@/components/ui/NoiseTexture";
 import ScrambleText from "@/components/ui/ScrambleText";
@@ -11,6 +12,7 @@ import Button from "@/components/ui/Button";
 import TextRevealHeading from "@/components/ui/TextRevealHeading";
 import { InteractiveServices } from "@/components/ui/InteractiveServices";
 import { ImageMarqueeSection } from "@/components/ui/ImageMarqueeSection";
+import TeamSection from "@/components/TeamSection";
 import {
 
   ArrowRight, ArrowUpRight, ChevronDown, ChevronUp,
@@ -194,7 +196,8 @@ export default function Home() {
       ══════════════════════════════════════════ */}
       <section className="relative min-h-screen flex flex-col justify-center items-center text-center overflow-hidden">
         <HeroBackground />
-        <div className="relative z-10 max-w-5xl mx-auto px-6 w-full pt-48 pb-24 flex flex-col items-center">
+        <HeroSideAnimations />
+        <div className="relative z-20 max-w-7xl mx-auto px-6 md:px-12 w-full pt-48 pb-24 flex flex-col items-center">
           <div className="inline-flex items-center gap-3 px-5 py-2.5 rounded-full border border-[#FD4F00]/30 bg-[#FD4F00]/10 backdrop-blur-sm mb-10 hover:bg-[#FD4F00]/20 transition-colors">
             <span className="w-2 h-2 rounded-full bg-[#FD4F00] animate-pulse" />
             <span className="text-[#FD4F00] text-sm font-semibold tracking-widest uppercase">
@@ -237,7 +240,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="absolute bottom-0 left-0 w-full z-10 border-t border-white/8 py-4 bg-white/[0.02] backdrop-blur-sm">
+        <div className="absolute bottom-0 left-0 w-full z-20 border-t border-white/8 py-4 bg-white/[0.02] backdrop-blur-sm">
           <MarqueeTicker
           items={["WEBSITE DEVELOPMENT", "WEB DEVELOPMENT", "CUSTOM WEB DEVELOPMENT", "WEB APPLICATIONS", "E-COMMERCE DEVELOPMENT", "WORDPRESS DEVELOPMENT", "WEBSITE DESIGN"]}
             speed={30} itemClassName="text-white/40"
@@ -256,7 +259,7 @@ export default function Home() {
       {/* ══════════════════════════════════════════
           SECTION 1: ABOUT — Image Collage + Content
       ══════════════════════════════════════════ */}
-      <section id="about" className="py-28 bg-[#02050A] relative overflow-hidden">
+      <section id="about" className="py-24 bg-[#02050A] relative overflow-hidden">
         <div
           className="absolute -top-40 right-0 w-[600px] h-[600px] bg-[#FD4F00]/5 rounded-full blur-[120px] pointer-events-none"
           style={{ willChange: "transform", transform: "translate3d(0, 0, 0)" }}
@@ -371,7 +374,7 @@ export default function Home() {
       {/* ══════════════════════════════════════════
           SECTION 2: BENTO GRID — What We Do Best
       ══════════════════════════════════════════ */}
-      <section className="py-28 bg-[#040810]">
+      <section className="py-24 bg-[#040810]">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           <FadeIn>
             <div className="text-center mb-16">
@@ -490,7 +493,7 @@ export default function Home() {
       {/* ══════════════════════════════════════════
           SECTION 3: WHY CHOOSE US
       ══════════════════════════════════════════ */}
-      <section className="py-32 bg-[#02050A] relative overflow-hidden">
+      <section className="py-24 bg-[#02050A] relative overflow-hidden">
         <div
           className="absolute right-0 top-0 w-[800px] h-[600px] bg-[#6C24FA]/8 rounded-full blur-[150px] pointer-events-none"
           style={{ willChange: "transform", transform: "translate3d(0, 0, 0)" }}
@@ -562,7 +565,7 @@ export default function Home() {
       {/* ══════════════════════════════════════════
           SECTION 4: GIANT OUTLINE MARQUEE + PORTFOLIO
       ══════════════════════════════════════════ */}
-      <section className="bg-[#040810] overflow-hidden pt-20">
+      <section className="bg-[#040810] overflow-hidden py-24">
         <div className="mb-16 overflow-hidden">
           <div
             className="flex gap-0 w-max"
@@ -591,44 +594,44 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="flex gap-6 px-6 md:px-12 pb-20 overflow-x-auto snap-x snap-mandatory no-scrollbar">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
          {[
   {
-    img: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=800&q=80",
+    img: "/projects/wordpress-business.jpg",
     title: "WordPress Business Website Development",
     cat: "WordPress & SEO",
     color: "#6C24FA"
   },
   {
-    img: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80",
+    img: "/projects/ecommerce-website.jpg",
     title: "Ecommerce Website Development",
     cat: "Ecommerce Development",
     color: "#FD4F00"
   },
   {
-    img: "https://images.unsplash.com/photo-1582407947304-fd86f28320be?auto=format&fit=crop&w=800&q=80",
+    img: "/projects/real-estate-app.jpg",
     title: "Custom Real Estate Web Application",
     cat: "Web Application",
     color: "#6C24FA"
   },
   {
-    img: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80",
+    img: "/projects/restaurant-ordering.jpg",
     title: "Restaurant Food Ordering System",
     cat: "Web App",
     color: "#FD4F00"
   },
 ].map((item, i) => (
             <motion.div key={i} initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: i * 0.1 }}
-              className="min-w-[340px] md:min-w-[460px] snap-center group cursor-pointer shrink-0">
-              <div className="rounded-[2rem] overflow-hidden border border-white/5 bg-[#0A0F1A] aspect-[4/3] relative mb-5">
+              className="group cursor-pointer">
+              <div className="rounded-[2rem] overflow-hidden border border-white/10 bg-[#0A0F1A] aspect-[4/3] relative mb-5">
                 <img
                   src={item.img}
                   alt={item.title}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full object-cover opacity-60 group-hover:opacity-90 group-hover:scale-105 transition-all duration-700"
+                  className="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0A0F1A] via-transparent to-transparent opacity-70" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0A0F1A]/80 via-transparent to-transparent opacity-60" />
                 <div className="absolute top-5 left-5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest" style={{ background: item.color + "22", color: item.color, border: `1px solid ${item.color}44` }}>
                   {item.cat}
                 </div>
@@ -642,7 +645,7 @@ export default function Home() {
       {/* ══════════════════════════════════════════
           SECTION 5: OUR PROCESS
       ══════════════════════════════════════════ */}
-      <section className="py-32 bg-[#02050A] relative overflow-hidden">
+      <section className="py-24 bg-[#02050A] relative overflow-hidden">
         <div className="relative text-center mb-24">
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[20vw] font-black uppercase select-none pointer-events-none whitespace-nowrap text-transparent" style={{ WebkitTextStroke: "1px rgba(255,255,255,0.05)" }}>
             OUR
@@ -719,14 +722,14 @@ export default function Home() {
                 {/* Full-bleed image top half */}
                 <div className="absolute inset-0 overflow-hidden rounded-[2rem]">
                   <img
-                    src="/projects/leadstonk.png"
+                    src="/projects/case-leadstonk.jpg"
                     alt="Leadstonk"
                     loading="lazy"
                     decoding="async"
-                    className="w-full h-full object-cover object-top opacity-25 group-hover:opacity-35 group-hover:scale-105 transition-all duration-700"
+                    className="w-full h-full object-cover object-center opacity-70 group-hover:opacity-85 group-hover:scale-105 transition-all duration-700"
                   />
                   {/* Gradient overlay */}
-                  <div className="absolute inset-0" style={{ background: "linear-gradient(to top, #0d0d1a 40%, transparent 100%)" }} />
+                  <div className="absolute inset-0" style={{ background: "linear-gradient(to top, #0d0d1a 32%, rgba(13,13,26,0.38) 65%, rgba(13,13,26,0.18) 100%)" }} />
                 </div>
                 {/* Content */}
                 <div className="absolute inset-0 flex flex-col justify-between p-8 z-10">
@@ -766,13 +769,13 @@ export default function Home() {
                 {/* Full-bleed image */}
                 <div className="absolute inset-0 overflow-hidden rounded-[2rem]">
                   <img
-                    src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=80"
+                    src="/projects/dental.jpg"
                     alt="Dental Clinic"
                     loading="lazy"
                     decoding="async"
-                    className="w-full h-full object-cover opacity-30 group-hover:opacity-45 group-hover:scale-105 transition-all duration-700"
+                    className="w-full h-full object-cover object-center opacity-55 group-hover:opacity-70 group-hover:scale-105 transition-all duration-700"
                   />
-                  <div className="absolute inset-0" style={{ background: "linear-gradient(to top, #070D18 40%, transparent 100%)" }} />
+                  <div className="absolute inset-0" style={{ background: "linear-gradient(to top, #070D18 35%, rgba(7,13,24,0.45) 68%, rgba(7,13,24,0.22) 100%)" }} />
                 </div>
 
                 {/* Content */}
@@ -804,9 +807,9 @@ export default function Home() {
             </FadeIn>
 
 {/* LoadBoardTruck card — full bleed premium */}
-<FadeIn delay={0.15} direction="left">
+<FadeIn delay={0.15} direction="left" className="md:col-span-2">
   <div
-    className="relative rounded-[2rem] overflow-hidden group cursor-pointer h-[540px]"
+    className="relative rounded-[2rem] overflow-hidden group cursor-pointer h-[440px] md:h-[460px]"
     style={{ background: "linear-gradient(135deg, #070D18 0%, #171027 100%)" }}
   >
     {/* Ambient glows */}
@@ -820,11 +823,11 @@ export default function Home() {
         alt="LoadBoardTruck freight load board platform"
         loading="lazy"
         decoding="async"
-        className="w-full h-full object-cover object-top opacity-30 group-hover:opacity-45 group-hover:scale-105 transition-all duration-700"
+        className="w-full h-full object-cover object-top opacity-60 group-hover:opacity-75 group-hover:scale-105 transition-all duration-700"
       />
       <div
         className="absolute inset-0"
-        style={{ background: "linear-gradient(to top, #070D18 40%, transparent 100%)" }}
+        style={{ background: "linear-gradient(to top, #070D18 34%, rgba(7,13,24,0.52) 72%, rgba(7,13,24,0.24) 100%)" }}
       />
     </div>
 
@@ -890,9 +893,14 @@ export default function Home() {
       </section>
 
       {/* ══════════════════════════════════════════
+          SECTION 6.5: MEET THE TEAM
+      ══════════════════════════════════════════ */}
+      <TeamSection />
+
+      {/* ══════════════════════════════════════════
           SECTION 7: TESTIMONIALS — ALL 5 VISIBLE
       ══════════════════════════════════════════ */}
-      <section className="py-32 bg-[#02050A] border-y border-white/5 overflow-hidden">
+      <section className="py-24 bg-[#02050A] border-y border-white/5 overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           {/* Header */}
           <FadeIn>
@@ -913,23 +921,27 @@ export default function Home() {
             </div>
           </FadeIn>
 
-          {/* 5 testimonial cards — top row 3, bottom row 2 centered */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-5">
-            {testimonials.slice(0, 3).map((t, i) => (
+          {/* Balanced 2×2 testimonial grid aligned flush to max-w-7xl */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {testimonials.map((t, i) => (
               <motion.div
                 key={i}
-                initial={{ opacity: 0, y: 50 }}
+                initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: i * 0.1, ease: [0.16, 1, 0.3, 1] }}
-                className="relative p-7 rounded-[2rem] bg-[#070D18] border border-white/6 hover:border-[#FD4F00]/30 hover:shadow-[0_0_40px_rgba(253,79,0,0.07)] transition-all duration-500 group"
+                viewport={{ once: true, amount: "some" }}
+                transition={{ duration: 0.6, delay: i * 0.08, ease: [0.16, 1, 0.3, 1] }}
+                className={`relative p-7 rounded-[2rem] bg-[#070D18] border border-white/6 transition-all duration-500 group ${
+                  i % 2 === 0
+                    ? "hover:border-[#FD4F00]/30 hover:shadow-[0_0_40px_rgba(253,79,0,0.07)]"
+                    : "hover:border-[#6C24FA]/30 hover:shadow-[0_0_40px_rgba(108,36,250,0.07)]"
+                }`}
               >
                 {/* Stars */}
                 <div className="flex gap-1 text-[#FD4F00] mb-5">
                   {[...Array(5)].map((_, s) => <Star key={s} className="w-3.5 h-3.5 fill-current" />)}
                 </div>
                 {/* Quote */}
-                <p className="text-gray-300 text-sm leading-relaxed mb-6">&ldquo;{t.quote}&rdquo;</p>
+                <p className="text-gray-300 text-sm sm:text-base leading-relaxed mb-6">&ldquo;{t.quote}&rdquo;</p>
                 {/* Author */}
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-full overflow-hidden border border-white/10 shrink-0">
@@ -941,34 +953,7 @@ export default function Home() {
                   </div>
                 </div>
                 {/* Accent corner */}
-                <div className="absolute top-6 right-6 text-[#6C24FA]/40 text-4xl font-serif leading-none">&ldquo;</div>
-              </motion.div>
-            ))}
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:max-w-[66%] mx-auto">
-            {testimonials.slice(3).map((t, i) => (
-              <motion.div
-                key={i + 3}
-                initial={{ opacity: 0, y: 50 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: 0.3 + i * 0.1, ease: [0.16, 1, 0.3, 1] }}
-                className="relative p-7 rounded-[2rem] bg-[#070D18] border border-white/6 hover:border-[#6C24FA]/30 hover:shadow-[0_0_40px_rgba(108,36,250,0.07)] transition-all duration-500 group"
-              >
-                <div className="flex gap-1 text-[#FD4F00] mb-5">
-                  {[...Array(5)].map((_, s) => <Star key={s} className="w-3.5 h-3.5 fill-current" />)}
-                </div>
-                <p className="text-gray-300 text-sm leading-relaxed mb-6">&ldquo;{t.quote}&rdquo;</p>
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full overflow-hidden border border-white/10 shrink-0">
-                    <img src={t.avatar} alt={t.name} loading="lazy" decoding="async" className="w-full h-full object-cover" />
-                  </div>
-                  <div>
-                    <div className="text-white font-bold text-sm">{t.name}</div>
-                    <div className="text-gray-500 text-xs">{t.role}</div>
-                  </div>
-                </div>
-                <div className="absolute top-6 right-6 text-[#FD4F00]/30 text-4xl font-serif leading-none">&ldquo;</div>
+                <div className={`absolute top-6 right-6 text-4xl font-serif leading-none ${i % 2 === 0 ? "text-[#6C24FA]/40" : "text-[#FD4F00]/30"}`}>&ldquo;</div>
               </motion.div>
             ))}
           </div>
@@ -978,15 +963,21 @@ export default function Home() {
       {/* ══════════════════════════════════════════
           SECTION 8: FAQ
       ══════════════════════════════════════════ */}
-      <section className="py-28 bg-[#040810]">
-        <div className="max-w-4xl mx-auto px-6 md:px-12">
-          <FadeIn>
-            <div className="text-center mb-16">
+      <section className="py-24 bg-[#040810]">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          <FadeIn className="lg:col-span-4 lg:sticky lg:top-28">
+            <div>
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#FD4F00]/25 bg-[#FD4F00]/8 text-[#FD4F00] text-xs font-bold uppercase tracking-widest mb-6">Questions</span>
-              <TextRevealHeading as="h2" className="text-5xl font-black text-white">Common Questions</TextRevealHeading>
+              <TextRevealHeading as="h2" className="text-4xl sm:text-5xl font-black text-white mb-5">Common Questions</TextRevealHeading>
+              <p className="text-gray-400 text-base leading-relaxed mb-6">
+                Straight answers about our web development, WordPress, eCommerce, and redesign services.
+              </p>
+              <PillBtn href="/contact" filled>
+                Ask Us Directly <ArrowRight className="w-4 h-4" />
+              </PillBtn>
             </div>
           </FadeIn>
-          <div>
+          <div className="lg:col-span-8">
             {faqs.map((faq, i) => <FAQItem key={i} faq={faq} index={i} />)}
           </div>
         </div>
@@ -995,7 +986,7 @@ export default function Home() {
       {/* ══════════════════════════════════════════
           SECTION 9: LET'S WORK TOGETHER
       ══════════════════════════════════════════ */}
-      <section className="py-28 bg-[#02050A] overflow-hidden">
+      <section className="py-24 bg-[#02050A] overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           {/* Image banner with SPINNING RING CTA button */}
           <FadeIn>
