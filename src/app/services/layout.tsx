@@ -2,28 +2,17 @@ import type { Metadata } from "next";
 import GSAPScrollAnimations from "@/components/ui/GSAPScrollAnimations";
 
 export const metadata: Metadata = {
-  title: "Web & Software Development Services",
+  title: { absolute: "Website, App, SEO & Marketing Services | WTechVerce" },
   description:
-    "WTechVerce offers custom software development, web application engineering, SaaS platform development, eCommerce solutions, and UI/UX design for global businesses.",
-  keywords: [
-    "custom software development services",
-    "web development services",
-    "SaaS development company",
-    "custom web application development",
-    "UI UX design services",
-    "enterprise software development",
-    "Next.js development company",
-    "hire software developers",
-    "React development agency",
-    "offshore development team",
-  ],
+    "Explore our website design, ecommerce store, mobile app, SEO and digital marketing services, built to help your business get found and grow online.",
+  keywords: ["digital agency services", "WTechVerce"],
   alternates: {
     canonical: "https://wtechverce.com/services",
   },
   openGraph: {
-    title: "Web & Software Development Services | WTechVerce",
+    title: { absolute: "Website, App, SEO & Marketing Services | WTechVerce" },
     description:
-      "Explore WTechVerce's full range of engineering services — from custom software and SaaS platforms to full-stack web applications and UI/UX design.",
+      "Explore our website design, ecommerce store, mobile app, SEO and digital marketing services, built to help your business get found and grow online.",
     url: "https://wtechverce.com/services",
     images: [
       {
@@ -36,9 +25,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Web & Software Development Services | WTechVerce",
+    title: { absolute: "Website, App, SEO & Marketing Services | WTechVerce" },
     description:
-      "Explore WTechVerce's full range of engineering services — from custom software and SaaS platforms to full-stack web applications and UI/UX design.",
+      "Explore our website design, ecommerce store, mobile app, SEO and digital marketing services, built to help your business get found and grow online.",
     images: ["/og-image.png"],
   },
 };

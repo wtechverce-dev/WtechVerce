@@ -7,53 +7,25 @@ import Button from "@/components/ui/Button";
 import NoiseTexture from "@/components/ui/NoiseTexture";
 
 export const metadata: Metadata = {
-  title: "Custom Mobile App Development Services & Apps",
+  title: { absolute: "Mobile App Development for Startups & SMEs | WTechVerce" },
   description:
-    "WTechVerce provides custom mobile app development services for iOS and Android. High-performance React Native, Flutter, and scalable apps.",
-  keywords: [
-    "custom mobile app development services",
-    "ios app development services",
-    "cross platform app development company",
-    "cross platform app development services",
-    "on demand app development company",
-    "hybrid app development company",
-    "enterprise app development company",
-    "custom mobile application development company",
-    "custom ios app development",
-    "custom android app development",
-    "react native mobile app development company",
-    "flutter mobile app development services",
-    "cross-platform app development services",
-    "mobile application development services company",
-    "best mobile app development services",
-    "mobile app development services in usa",
-    "native mobile app development services",
-    "cross platform app development companies",
-    "custom mobile app development service",
-    "custom enterprise mobile app development",
-    "custom web and mobile app development",
-    "cross-platform app development company",
-    "wearable app development company",
-    "wearable app development services",
-    "iot mobile app development services",
-    "travel mobile app development services",
-    "fitness app development services",
-  ],
+    "We design and build Android and iOS apps for startups and small businesses, from the first idea and screen design to testing and store launch.",
+  keywords: ["mobile app development for startups", "WTechVerce"],
   alternates: {
     canonical: "https://wtechverce.com/services/mobile-app-development-services",
   },
   openGraph: {
-    title: "Custom Mobile App Development Services & Apps | WTechVerce",
+    title: { absolute: "Mobile App Development for Startups & SMEs | WTechVerce" },
     description:
-      "WTechVerce provides custom mobile app development services for iOS and Android. High-performance React Native, Flutter, and scalable apps.",
+      "We design and build Android and iOS apps for startups and small businesses, from the first idea and screen design to testing and store launch.",
     url: "https://wtechverce.com/services/mobile-app-development-services",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Custom Mobile App Development Services & Apps | WTechVerce",
+    title: { absolute: "Mobile App Development for Startups & SMEs | WTechVerce" },
     description:
-      "WTechVerce provides custom mobile app development services for iOS and Android. High-performance React Native, Flutter, and scalable apps.",
+      "We design and build Android and iOS apps for startups and small businesses, from the first idea and screen design to testing and store launch.",
   },
 };
 
@@ -143,13 +115,11 @@ export default function MobileAppDevelopmentServicesPage() {
             Native &amp; Cross-Platform Mobile Engineering
           </div>
           <h1 data-text-reveal className="text-5xl md:text-7xl font-black mb-6 tracking-tight leading-[1.05]">
-            Custom Mobile App <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00B4D8] to-[#90E0EF]">
-              Development Services
-            </span>
+            Mobile App Development <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00B4D8] to-[#90E0EF]">for Startups</span>
           </h1>
           <p className="text-xl text-gray-300 leading-relaxed mb-6">
-            WTechVerce delivers market-tested <strong className="text-white">custom mobile app development services</strong> for iOS and Android. As an industry-leading <strong className="text-white">cross platform app development company</strong> and full-service <strong className="text-white">custom mobile application development company</strong>, we transform ambitious product concepts into high-engagement, store-approved mobile products.
+            Turn your idea into an Android or iOS app. We help you pick the features that matter first, design the screens, build and test the app, and guide you through the store launch.
           </p>
           <p className="text-base text-gray-400 leading-relaxed mb-10">
             Whether you require dedicated <strong className="text-white">ios app development services</strong> using Swift and SwiftUI, high-performance <strong className="text-white">custom android app development</strong> with Kotlin, or unified multi-platform apps using Flutter and React Native, our senior mobile engineers build resilient architectures designed to capture market share.

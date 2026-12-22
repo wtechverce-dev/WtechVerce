@@ -7,33 +7,25 @@ import Button from "@/components/ui/Button";
 import NoiseTexture from "@/components/ui/NoiseTexture";
 
 export const metadata: Metadata = {
-  title: "Technical SEO Services & Search Optimization",
+  title: { absolute: "SEO Services for New Business Websites | WTechVerce" },
   description:
-    "Boost organic search rankings with technical SEO services from WTechVerce. We optimize Core Web Vitals, site architecture, and indexation.",
-  keywords: [
-    "Professional SEO Services",
-    "expert seo services",
-    "top results digital marketing agency",
-    "corporate performance marketing solutions",
-    "advanced data driven seo campaigns",
-    "search engine marketing traffic growth",
-    "professional off page link building services",
-  ],
+    "Help your new website get found with keyword research, technical fixes, on-page SEO, useful content and clear monthly progress reports.",
+  keywords: ["SEO services for new business websites", "WTechVerce"],
   alternates: {
     canonical: "https://wtechverce.com/services/seo-services",
   },
   openGraph: {
-    title: "Technical SEO Services & Search Optimization | WTechVerce",
+    title: { absolute: "SEO Services for New Business Websites | WTechVerce" },
     description:
-      "Boost organic search rankings with technical SEO services from WTechVerce. We optimize Core Web Vitals, site architecture, and indexation.",
+      "Help your new website get found with keyword research, technical fixes, on-page SEO, useful content and clear monthly progress reports.",
     url: "https://wtechverce.com/services/seo-services",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Technical SEO Services & Search Optimization | WTechVerce",
+    title: { absolute: "SEO Services for New Business Websites | WTechVerce" },
     description:
-      "Boost organic search rankings with technical SEO services from WTechVerce. We optimize Core Web Vitals, site architecture, and indexation.",
+      "Help your new website get found with keyword research, technical fixes, on-page SEO, useful content and clear monthly progress reports.",
   },
 };
 
@@ -112,13 +104,11 @@ export default function SeoServicesPage() {
             Search Engine Dominance
           </div>
           <h1 data-text-reveal className="text-5xl md:text-7xl font-black mb-6 tracking-tight leading-[1.05]">
-            Professional SEO <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#8a4bfa] to-[#c4b5fd]">
-              Services
-            </span>
+            SEO Services for <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#8a4bfa] to-[#c4b5fd]">New Business Websites</span>
           </h1>
           <p className="text-xl text-gray-300 leading-relaxed mb-6">
-            Boost your online visibility and drive organic traffic with our <strong className="text-white">professional SEO services</strong>. We optimize your website to rank higher on Google search results, capture high-intent customers, and convert organic impressions into revenue.
+            A new website needs a clear plan to get found. We research the searches your customers use, fix technical issues, improve your pages and content, and report what changes each month.
           </p>
           <p className="text-base text-gray-400 leading-relaxed mb-10">
             As a top results digital marketing agency, we engineer corporate performance marketing solutions, advanced data driven seo campaigns, and professional off page link building services that consistently drive search engine marketing traffic growth that compounds over time.

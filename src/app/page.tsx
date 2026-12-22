@@ -201,22 +201,22 @@ export default function Home() {
           <div className="inline-flex items-center gap-3 px-5 py-2.5 rounded-full border border-[#FD4F00]/30 bg-[#FD4F00]/10 backdrop-blur-sm mb-10 hover:bg-[#FD4F00]/20 transition-colors">
             <span className="w-2 h-2 rounded-full bg-[#FD4F00] animate-pulse" />
             <span className="text-[#FD4F00] text-sm font-semibold tracking-widest uppercase">
-            <ScrambleText text="Website & Web Development" delay={0.2} duration={1} />
+            <ScrambleText text="Websites, SEO & Marketing" delay={0.2} duration={1} />
             </span>
           </div>
 
           <div className="mb-8 w-full flex flex-col items-center">
             <h1 className="text-[clamp(2.8rem,6vw,6.5rem)] font-black leading-[1.05] tracking-[-0.04em] text-center">
-             <span className="block text-white">Website</span>
+             <span className="block text-white">Web Design</span>
 <span className="block text-transparent bg-clip-text bg-gradient-to-r from-[#FD4F00] via-[#ff6a2a] to-[#FD4F00] bg-[length:200%] animate-gradient">
-  Development Company
+  & SEO Agency
 </span>
             </h1>
           </div>
 
           <div className="flex flex-col items-center gap-8 max-w-3xl text-center">
             <p className="text-gray-400 text-lg md:text-xl leading-relaxed">
-           WTechVerce is a website development company and web development agency creating high-performance websites and web applications for startups and growing businesses. We provide custom web development services, responsive website development, and eCommerce website solutions tailored to your business goals.
+           WTechVerce is a web design and SEO agency for startups and small businesses. We build websites, online stores and apps, then help them grow with search engine optimization and digital marketing.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center w-full sm:w-auto mt-4">
               <Button href="/contact" variant="primary" size="lg" filled>
@@ -381,7 +381,7 @@ export default function Home() {
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#6C24FA]/25 bg-[#6C24FA]/10 text-[#6C24FA] text-xs font-bold uppercase tracking-widest mb-6">
                 Our Expertise
               </span>
-             <TextRevealHeading as="h2" className="text-5xl md:text-6xl font-black text-white tracking-[-0.03em]">Website &amp; Web Development Services to <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#6C24FA] to-[#FD4F00]">Grow Your Business</span></TextRevealHeading>
+             <TextRevealHeading as="h2" className="text-5xl md:text-6xl font-black text-white tracking-[-0.03em]">Website, SEO &amp; Marketing Services to <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#6C24FA] to-[#FD4F00]">Grow Your Business</span></TextRevealHeading>
             </div>
           </FadeIn>
 

@@ -29,7 +29,7 @@ export const founderProfile = {
   experienceBadge: "6+ Years · Custom Web Developer",
   foundedYear: "2024",
   company: "WTechVerce",
-  email: "wtechverce.io@gmail.com",
+  email: "hello@wtechverce.com",
   phone: "+92 313-7102600",
   phoneHref: "tel:+923137102600",
   location: "Pakistan · Serving Clients Worldwide",

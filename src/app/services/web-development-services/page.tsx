@@ -7,51 +7,25 @@ import Button from "@/components/ui/Button";
 import NoiseTexture from "@/components/ui/NoiseTexture";
 
 export const metadata: Metadata = {
-  title: "Website Development Company & Web Agency",
+  title: { absolute: "Custom Website Development for Small Business | WTechVerce" },
   description:
-    "WTechVerce is a website development company providing custom web development services, bespoke web applications, and responsive portals.",
-  keywords: [
-    "website development company",
-    "web development agency",
-    "custom web development",
-    "web application development company",
-    "custom web development services",
-    "custom web application development services",
-    "custom website development services",
-    "website design and development services",
-    "website development for small business",
-    "white label web development services",
-    "web portal development company",
-    "custom web portal development",
-    "react js application development company",
-    "custom python web development company",
-    "laravel website development company",
-    "php website development services",
-    "custom web application development cost",
-    "white label web development agency",
-    "web development and seo company",
-    "responsive web development company",
-    "bespoke web application development company",
-    "customized web application development",
-    "bespoke web application development",
-    "affordable web development services",
-    "custom web app development",
-  ],
+    "Get a fast, mobile friendly custom website planned around your customers, with clean page structure and search basics ready from launch day.",
+  keywords: ["custom website development for small business", "WTechVerce"],
   alternates: {
     canonical: "https://wtechverce.com/services/web-development-services",
   },
   openGraph: {
-    title: "Website Development Company & Web Agency | WTechVerce",
+    title: { absolute: "Custom Website Development for Small Business | WTechVerce" },
     description:
-      "WTechVerce is a website development company providing custom web development services, bespoke web applications, and responsive portals.",
+      "Get a fast, mobile friendly custom website planned around your customers, with clean page structure and search basics ready from launch day.",
     url: "https://wtechverce.com/services/web-development-services",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Website Development Company & Web Agency | WTechVerce",
+    title: { absolute: "Custom Website Development for Small Business | WTechVerce" },
     description:
-      "WTechVerce is a website development company providing custom web development services, bespoke web applications, and responsive portals.",
+      "Get a fast, mobile friendly custom website planned around your customers, with clean page structure and search basics ready from launch day.",
   },
 };
 
@@ -138,13 +112,11 @@ export default function WebDevelopmentServicesPage() {
             Bespoke Web Development Agency
           </div>
           <h1 data-text-reveal className="text-5xl md:text-7xl font-black mb-6 tracking-tight leading-[1.05]">
-            Website Development Company &amp; <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FD4F00] to-[#ff8c42]">
-              Custom Web Applications
-            </span>
+            Custom Website Development <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FD4F00] to-[#ff8c42]">for Small Business</span>
           </h1>
           <p className="text-xl text-gray-300 leading-relaxed mb-6">
-            Slow templates, fragile plugins, and rigid page builders quietly cost businesses leads every day. WTechVerce is a dedicated website development company and web development agency that turns sluggish web properties into fast, conversion-focused digital products.
+            Your website should load fast, explain what you do and make it easy to get in touch. We plan and build custom, mobile friendly websites around your customers, with search basics in place from launch day.
           </p>
           <p className="text-base text-gray-400 leading-relaxed mb-10">
             Whether you are launching a bespoke web application with React and Next.js, building an interactive customer portal, or hiring a technical partner for white label web development services, our senior engineers deliver clean, maintainable codebases you own outright.

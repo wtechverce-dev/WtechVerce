@@ -1,26 +1,17 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact Us — Hire Web & Software Developers",
+  title: { absolute: "Contact Our Web Design and SEO Agency | WTechVerce" },
   description:
-    "Ready to build custom software, a SaaS product, or a high-performance web app? Contact WTechVerce. We serve clients across the US, UK, and worldwide. Free consultation.",
-  keywords: [
-    "hire custom software developers",
-    "hire web developers US UK",
-    "contact web development company",
-    "offshore software development team",
-    "custom software development quote",
-    "SaaS development consultation",
-    "WTechVerce contact",
-    "hire full stack engineering team",
-  ],
+    "Tell us about your website, online store, app or marketing goals. Contact WTechVerce to discuss your project, timeline and budget with our team.",
+  keywords: ["hire web design and SEO agency", "WTechVerce"],
   alternates: {
     canonical: "https://wtechverce.com/contact",
   },
   openGraph: {
-    title: "Contact Us | WTechVerce",
+    title: { absolute: "Contact Our Web Design and SEO Agency | WTechVerce" },
     description:
-      "Have a project in mind? Reach out to WTechVerce and let's build your next digital product together. We respond within 24 hours.",
+      "Tell us about your website, online store, app or marketing goals. Contact WTechVerce to discuss your project, timeline and budget with our team.",
     url: "https://wtechverce.com/contact",
     images: [
       {
@@ -33,9 +24,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Us | WTechVerce",
+    title: { absolute: "Contact Our Web Design and SEO Agency | WTechVerce" },
     description:
-      "Let's build something amazing together. Contact WTechVerce — we respond within 24 hours.",
+      "Tell us about your website, online store, app or marketing goals. Contact WTechVerce to discuss your project, timeline and budget with our team.",
     images: ["/og-image.png"],
   },
 };

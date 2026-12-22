@@ -7,33 +7,25 @@ import Button from "@/components/ui/Button";
 import NoiseTexture from "@/components/ui/NoiseTexture";
 
 export const metadata: Metadata = {
-  title: "UI/UX Design Services for Web & Mobile Apps",
+  title: { absolute: "UI/UX Design for Small Business Websites | WTechVerce" },
   description:
-    "Modern UI/UX design services by WTechVerce. We craft clean, intuitive web and mobile interfaces, Figma design systems, and user journeys.",
-  keywords: [
-    "UI/UX Design Services",
-    "professional ui/ux design services",
-    "premium ui ux design agency",
-    "custom digital product interface design",
-    "software prototype wireframing",
-    "responsive website layout design",
-    "user experience and mobile interface wireframes",
-  ],
+    "Clear, user friendly website and app design, from wireframes to Figma prototypes, so visitors can find what they need and contact or buy easily.",
+  keywords: ["UI UX design for small business websites", "WTechVerce"],
   alternates: {
     canonical: "https://wtechverce.com/services/ui-ux-design-services",
   },
   openGraph: {
-    title: "UI/UX Design Services for Web & Mobile Apps | WTechVerce",
+    title: { absolute: "UI/UX Design for Small Business Websites | WTechVerce" },
     description:
-      "Modern UI/UX design services by WTechVerce. We craft clean, intuitive web and mobile interfaces, Figma design systems, and user journeys.",
+      "Clear, user friendly website and app design, from wireframes to Figma prototypes, so visitors can find what they need and contact or buy easily.",
     url: "https://wtechverce.com/services/ui-ux-design-services",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "UI/UX Design Services for Web & Mobile Apps | WTechVerce",
+    title: { absolute: "UI/UX Design for Small Business Websites | WTechVerce" },
     description:
-      "Modern UI/UX design services by WTechVerce. We craft clean, intuitive web and mobile interfaces, Figma design systems, and user journeys.",
+      "Clear, user friendly website and app design, from wireframes to Figma prototypes, so visitors can find what they need and contact or buy easily.",
   },
 };
 
@@ -112,13 +104,11 @@ export default function UiUxDesignServicesPage() {
             Human-Centric Interface Design
           </div>
           <h1 data-text-reveal className="text-5xl md:text-7xl font-black mb-6 tracking-tight leading-[1.05]">
-            Professional UI/UX <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#6B21A8] to-[#c87bff]">
-              Design Services
-            </span>
+            UI/UX Design for <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#6B21A8] to-[#c87bff]">Small Business Websites</span>
           </h1>
           <p className="text-xl text-gray-300 leading-relaxed mb-6">
-            Enhance your digital product with modern <strong className="text-white">UI/UX design services</strong>. We focus on creating clean, intuitive, and engaging interfaces that your users will love and your business can scale.
+            Good design helps visitors find what they need without thinking twice. We map user journeys, sketch wireframes and build Figma prototypes you can review before development starts.
           </p>
           <p className="text-base text-gray-400 leading-relaxed mb-10">
             As a premium UI UX design agency, we combine custom digital product interface design, software prototype wireframing, and responsive website layout design to turn complicated workflows into joyful digital experiences.

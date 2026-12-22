@@ -65,7 +65,7 @@ export default function Footer() {
               />
             </Link>
             <p className="text-white/50 text-base md:text-lg leading-relaxed max-w-sm font-medium">
-              A web and software development company building custom applications, scalable SaaS platforms, and high-performance digital products for global businesses.
+              A web design, SEO and digital marketing agency building websites, online stores and apps that help businesses grow worldwide.
             </p>
           </div>
 

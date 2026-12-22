@@ -1,28 +1,17 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Our Process — How We Build World-Class Products",
+  title: { absolute: "Our Website Design and Growth Process | WTechVerce" },
   description:
-    "Learn how WTechVerce works — from Discovery and Planning to Design, Development, and Launch. A proven, transparent process that delivers results on time.",
-  keywords: [
-    "web development process",
-    "how we build software",
-    "agile development process",
-    "product development steps",
-    "software development workflow",
-    "design to launch process",
-    "WTechVerce process",
-    "how digital agencies work",
-    "project management process",
-    "web app development lifecycle",
-  ],
+    "See how we plan, design, build, test and launch your website, then support its growth with SEO and marketing, with clear updates at every stage.",
+  keywords: ["website design process", "WTechVerce"],
   alternates: {
     canonical: "https://wtechverce.com/process",
   },
   openGraph: {
-    title: "Our Process | WTechVerce",
+    title: { absolute: "Our Website Design and Growth Process | WTechVerce" },
     description:
-      "From discovery to launch — see how WTechVerce delivers world-class digital products with a transparent, proven process.",
+      "See how we plan, design, build, test and launch your website, then support its growth with SEO and marketing, with clear updates at every stage.",
     url: "https://wtechverce.com/process",
     images: [
       {
@@ -35,9 +24,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Our Process | WTechVerce",
+    title: { absolute: "Our Website Design and Growth Process | WTechVerce" },
     description:
-      "Transparent. Proven. Results-driven. Discover how WTechVerce builds your product from idea to launch.",
+      "See how we plan, design, build, test and launch your website, then support its growth with SEO and marketing, with clear updates at every stage.",
     images: ["/og-image.png"],
   },
 };

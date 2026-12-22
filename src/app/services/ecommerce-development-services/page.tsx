@@ -7,35 +7,25 @@ import Button from "@/components/ui/Button";
 import NoiseTexture from "@/components/ui/NoiseTexture";
 
 export const metadata: Metadata = {
-  title: "eCommerce Web Development Company & Apps",
+  title: { absolute: "Ecommerce Store Setup and SEO Services | WTechVerce" },
   description:
-    "WTechVerce is an ecommerce web development company. We engineer custom Shopify Plus stores, WooCommerce, and B2B online portals.",
-  keywords: [
-    "ecommerce web development company",
-    "shopify app development services",
-    "ecommerce software development company",
-    "shopify plus development company",
-    "b2b ecommerce development services",
-    "shopify plus web development company",
-    "ecommerce website design and development services",
-    "custom ecommerce development services",
-    "headless ecommerce architecture",
-  ],
+    "Launch a Shopify or WooCommerce store with clear product pages, smooth checkout and ongoing SEO that helps shoppers find your products online.",
+  keywords: ["ecommerce store setup and SEO services", "WTechVerce"],
   alternates: {
     canonical: "https://wtechverce.com/services/ecommerce-development-services",
   },
   openGraph: {
-    title: "eCommerce Web Development Company & Apps | WTechVerce",
+    title: { absolute: "Ecommerce Store Setup and SEO Services | WTechVerce" },
     description:
-      "WTechVerce is an ecommerce web development company. We engineer custom Shopify Plus stores, WooCommerce, and B2B online portals.",
+      "Launch a Shopify or WooCommerce store with clear product pages, smooth checkout and ongoing SEO that helps shoppers find your products online.",
     url: "https://wtechverce.com/services/ecommerce-development-services",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "eCommerce Web Development Company & Apps | WTechVerce",
+    title: { absolute: "Ecommerce Store Setup and SEO Services | WTechVerce" },
     description:
-      "WTechVerce is an ecommerce web development company. We engineer custom Shopify Plus stores, WooCommerce, and B2B online portals.",
+      "Launch a Shopify or WooCommerce store with clear product pages, smooth checkout and ongoing SEO that helps shoppers find your products online.",
   },
 };
 
@@ -125,13 +115,11 @@ export default function EcommerceDevelopmentServicesPage() {
             eCommerce Engineering &amp; Architecture
           </div>
           <h1 data-text-reveal className="text-5xl md:text-7xl font-black mb-6 tracking-tight leading-[1.05]">
-            eCommerce Web <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FF8833] to-[#ffb885]">
-              Development Company
-            </span>
+            Ecommerce Store Setup <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FF8833] to-[#ffb885]">and SEO Services</span>
           </h1>
           <p className="text-xl text-gray-300 leading-relaxed mb-6">
-            Accelerate your gross merchandise value (GMV) with an industry-leading <strong className="text-white">ecommerce web development company</strong>. We engineer high-converting digital storefronts, bespoke Shopify Plus solutions, and robust B2B platforms designed to maximize checkout velocity and customer lifetime value.
+            We set up Shopify and WooCommerce stores with clear product pages and a simple checkout, then work on SEO so shoppers can find your products and buy with confidence.
           </p>
           <p className="text-base text-gray-400 leading-relaxed mb-10">
             As a full-cycle <strong className="text-white">ecommerce software development company</strong> and recognized <strong className="text-white">shopify plus web development company</strong>, our engineers construct tailored digital commerce experiences, enterprise WooCommerce platforms, and custom headless storefronts backed by bulletproof shopping cart architecture.

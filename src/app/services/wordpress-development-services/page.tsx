@@ -6,38 +6,25 @@ import Button from "@/components/ui/Button";
 import NoiseTexture from "@/components/ui/NoiseTexture";
 
 export const metadata: Metadata = {
-  title: "Custom WordPress Web Development Services",
+  title: { absolute: "WordPress Website Design for Small Business | WTechVerce" },
   description:
-    "WTechVerce provides custom WordPress development. We build fast, secure themes, custom plugins, and modern headless CMS web tools.",
-  keywords: [
-    "wordpress development services",
-    "why wordpress website development",
-    "custom wordpress development",
-    "wordpress web development agency",
-    "wordpress website development company",
-    "custom wordpress development company",
-    "custom wordpress website development",
-    "woocommerce website development company",
-    "wordpress cms development services",
-    "custom wordpress plugin development company",
-    "custom wordpress web development",
-    "wordpress plugin development services",
-  ],
+    "Our WordPress website design gives small businesses a fast, secure and easy to edit site, with custom themes and on-page SEO setup included.",
+  keywords: ["WordPress website design for small business", "WTechVerce"],
   alternates: {
     canonical: "https://wtechverce.com/services/wordpress-development-services",
   },
   openGraph: {
-    title: "Custom WordPress Web Development Services | WTechVerce",
+    title: { absolute: "WordPress Website Design for Small Business | WTechVerce" },
     description:
-      "WTechVerce provides custom WordPress development. We build fast, secure themes, custom plugins, and modern headless CMS web tools.",
+      "Our WordPress website design gives small businesses a fast, secure and easy to edit site, with custom themes and on-page SEO setup included.",
     url: "https://wtechverce.com/services/wordpress-development-services",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Custom WordPress Web Development Services | WTechVerce",
+    title: { absolute: "WordPress Website Design for Small Business | WTechVerce" },
     description:
-      "WTechVerce provides custom WordPress development. We build fast, secure themes, custom plugins, and modern headless CMS web tools.",
+      "Our WordPress website design gives small businesses a fast, secure and easy to edit site, with custom themes and on-page SEO setup included.",
   },
 };
 
@@ -127,13 +114,11 @@ export default function WordPressDevelopmentServicesPage() {
             Custom WordPress Development Company
           </div>
           <h1 data-text-reveal className="text-5xl md:text-7xl font-black mb-6 tracking-tight leading-[1.05]">
-            WordPress Development <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#6C24FA] to-[#b785fc]">
-              Services &amp; Custom CMS
-            </span>
+            WordPress Website Design <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#6C24FA] to-[#b785fc]">for Small Business</span>
           </h1>
           <p className="text-xl text-gray-300 leading-relaxed mb-6">
-            Harness the unmatched publishing autonomy of WordPress without the drag of bloated page builders. As a premier <strong className="text-white">wordpress web development agency</strong> and recognized <strong className="text-white">wordpress website development company</strong>, we deliver enterprise-grade <strong className="text-white">wordpress development services</strong> engineered for Core Web Vitals speed, airtight security, and organic search dominance.
+            Get a WordPress website your team can update without a developer. We design custom themes, keep plugins lean and set up on-page SEO, so your site stays fast, secure and easy to find.
           </p>
           <p className="text-base text-gray-400 leading-relaxed mb-10">
             From bespoke WordPress theme development and enterprise WooCommerce engineering to custom plugins and decoupled headless CMS setups, our full-stack engineers craft clean PHP and React solutions that make content management fast, scalable, and effortless.

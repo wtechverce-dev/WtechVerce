@@ -21,27 +21,12 @@ export const metadata: Metadata = {
   // 🚀 Core SEO 🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀
   metadataBase: new URL("https://wtechverce.com"),
  title: {
-  default: "Website Development Company | WTechVerce",
+  default: "Web Design & SEO Agency for Small Businesses | WTechVerce",
   template: "%s | WTechVerce",
 },
  description:
-  "WTechVerce is a website development company and web development agency offering custom web development services and eCommerce web development projects.",
-  keywords: [
-    "custom web development agency",
-    "custom mobile app development services",
-    "affordable custom website development company",
-    "web application development company",
-    "web development company",
-    "software development company",
-    "custom software development",
-    "saas development",
-    "ecommerce development",
-    "ui ux design",
-    "website redesign",
-    "saas product development company",
-    "technology consulting",
-    "WTechVerce",
-  ],
+  "WTechVerce builds websites, online stores and apps, then grows them with SEO and digital marketing for small businesses and startups worldwide.",
+  keywords: ["web design and SEO agency for small businesses", "WTechVerce"],
   authors: [{ name: "WTechVerce", url: "https://wtechverce.com" }],
   creator: "WTechVerce",
   publisher: "WTechVerce",
@@ -58,15 +43,15 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://wtechverce.com",
     siteName: "WTechVerce",
-   title: "Website Development Company | WTechVerce",
+   title: { absolute: "Web Design & SEO Agency for Small Businesses | WTechVerce" },
 description:
-  "WTechVerce is a website development company and web development agency offering custom web development, responsive websites, and eCommerce solutions.",
+  "WTechVerce builds websites, online stores and apps, then grows them with SEO and digital marketing for small businesses and startups worldwide.",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "WTechVerce - Web & Software Development Company",
+        alt: "WTechVerce - Web Design & SEO Agency",
         type: "image/png",
       },
     ],
@@ -77,9 +62,9 @@ description:
     card: "summary_large_image",
     site: "@wtechverce",
     creator: "@wtechverce",
-   title: "Website Development Company | WTechVerce",
+   title: { absolute: "Web Design & SEO Agency for Small Businesses | WTechVerce" },
 description:
-  "WTechVerce is a website development company and web development agency offering custom web development, responsive websites, and eCommerce solutions.",
+  "WTechVerce builds websites, online stores and apps, then grows them with SEO and digital marketing for small businesses and startups worldwide.",
     images: ["/og-image.png"],
   },
 

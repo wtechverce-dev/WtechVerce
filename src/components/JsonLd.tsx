@@ -8,7 +8,7 @@ export default function JsonLd() {
     url: "https://wtechverce.com",
     logo: "https://wtechverce.com/wtech.png",
     description:
-      "WTechVerce is a website development company and web development agency providing custom web development services, responsive websites, eCommerce development, and web applications for businesses worldwide.",
+      "WTechVerce is a web design and SEO agency that builds websites, online stores and apps and helps businesses grow with digital marketing.",
     email: "wtechverce.io@gmail.com",
     telephone: "+92-313-7102600",
     address: {
@@ -48,7 +48,7 @@ export default function JsonLd() {
     name: "WTechVerce",
     url: "https://wtechverce.com",
     description:
-      "WTechVerce is a website development company and web development agency offering custom website and web application development services.",
+      "WTechVerce is a web design and SEO agency that builds websites, online stores and apps and helps businesses grow with digital marketing.",
   };
 
   const serviceSchema = {
@@ -59,7 +59,7 @@ export default function JsonLd() {
     email: "wtechverce.io@gmail.com",
     telephone: "+92-313-7102600",
     description:
-      "WTechVerce provides website development, custom web development, WordPress development, eCommerce development, website redesign, and web application development services.",
+      "WTechVerce is a web design and SEO agency that builds websites, online stores and apps and helps businesses grow with digital marketing.",
     priceRange: "$$",
     currenciesAccepted: "USD, PKR",
     paymentAccepted: "Bank Transfer, PayPal",

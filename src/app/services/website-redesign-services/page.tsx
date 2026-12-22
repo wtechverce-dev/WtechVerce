@@ -6,8 +6,8 @@ import Button from "@/components/ui/Button";
 import NoiseTexture from "@/components/ui/NoiseTexture";
 
 export const metadata: Metadata = {
-  title: "Strategic Website Redesign & Modernization",
-  description: "Modernize your website with strategic redesign services. Fix technical debt, enhance conversions, and preserve your existing SEO rankings.",
+  title: { absolute: "Website Redesign Services Without SEO Loss | WTechVerce" },
+  description: "Refresh an outdated website with a faster, cleaner design while we map redirects and protect the pages, content and rankings you already have.",
   alternates: {
     canonical: "https://wtechverce.com/services/website-redesign-services",
   },
@@ -43,13 +43,11 @@ export default function WebsiteRedesignServicesPage() {
             ← Back to Services
           </Link>
           <h1 data-text-reveal className="text-5xl md:text-7xl font-black mb-6 tracking-tight leading-[1.05]">
-            Website <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FD4F00] to-[#ff8c42]">
-              Redesign Services
-            </span>
+            Website Redesign <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FD4F00] to-[#ff8c42]">Without SEO Loss</span>
           </h1>
           <p className="text-xl text-gray-400 leading-relaxed mb-10">
-            A redesign isn't just a fresh coat of paint. It's a strategic overhaul to fix technical debt, improve user experience, and drive higher conversion rates.
+            Refresh an outdated website without starting your search visibility from zero. We review what already works, plan redirects, keep valuable content and rebuild the pages that hold you back.
           </p>
           <Button href="/contact" variant="primary" size="lg" filled>
             Audit Your Website <ArrowRight className="w-5 h-5 ml-2" />

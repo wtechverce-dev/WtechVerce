@@ -1,21 +1,10 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Our Portfolio — Real Projects, Real Results",
+  title: { absolute: "Website, Ecommerce & SEO Project Portfolio | WTechVerce" },
   description:
-    "Explore WTechVerce's portfolio of real-world projects including web apps, SaaS platforms, AI solutions, and UI/UX designs delivered for clients worldwide.",
-  keywords: [
-    "web development portfolio",
-    "digital agency portfolio",
-    "SaaS projects",
-    "AI projects portfolio",
-    "UI UX design case studies",
-    "WTechVerce work",
-    "client projects",
-    "best web design projects",
-    "software development case studies",
-    "startup website portfolio",
-  ],
+    "See website, ecommerce, web app and SEO projects by WTechVerce, with the goals, challenges and solutions behind each project we delivered.",
+  keywords: ["web design portfolio", "WTechVerce"],
   // ✅ This canonical applies to the /portfolio listing page.
   // Each portfolio detail page sets its own canonical via generateMetadata in [slug]/page.tsx
   alternates: {
@@ -23,9 +12,9 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Our Portfolio | WTechVerce",
+    title: { absolute: "Website, Ecommerce & SEO Project Portfolio | WTechVerce" },
     description:
-      "See the real-world products we have built — from SaaS platforms to AI-powered solutions. Check out WTechVerce's latest work.",
+      "See website, ecommerce, web app and SEO projects by WTechVerce, with the goals, challenges and solutions behind each project we delivered.",
     url: "https://wtechverce.com/portfolio",
     images: [
       {
@@ -38,9 +27,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Our Portfolio | WTechVerce",
+    title: { absolute: "Website, Ecommerce & SEO Project Portfolio | WTechVerce" },
     description:
-      "Real projects, real impact. See how WTechVerce builds digital products that drive growth.",
+      "See website, ecommerce, web app and SEO projects by WTechVerce, with the goals, challenges and solutions behind each project we delivered.",
     images: ["/og-image.png"],
   },
 };
