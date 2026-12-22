@@ -9,7 +9,7 @@ import NoiseTexture from "@/components/ui/NoiseTexture";
 export const metadata: Metadata = {
   title: { absolute: "Ecommerce Store Setup and SEO Services | WTechVerce" },
   description:
-    "Launch a Shopify or WooCommerce store with clear product pages, smooth checkout and ongoing SEO that helps shoppers find your products online.",
+    "Launch a Shopify or WooCommerce store with clear product pages, smooth checkout and ongoing SEO that helps buyers find your products.",
   keywords: ["ecommerce store setup and SEO services", "WTechVerce"],
   alternates: {
     canonical: "https://wtechverce.com/services/ecommerce-development-services",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: { absolute: "Ecommerce Store Setup and SEO Services | WTechVerce" },
     description:
-      "Launch a Shopify or WooCommerce store with clear product pages, smooth checkout and ongoing SEO that helps shoppers find your products online.",
+      "Launch a Shopify or WooCommerce store with clear product pages, smooth checkout and ongoing SEO that helps buyers find your products.",
     url: "https://wtechverce.com/services/ecommerce-development-services",
     type: "website",
   },
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: { absolute: "Ecommerce Store Setup and SEO Services | WTechVerce" },
     description:
-      "Launch a Shopify or WooCommerce store with clear product pages, smooth checkout and ongoing SEO that helps shoppers find your products online.",
+      "Launch a Shopify or WooCommerce store with clear product pages, smooth checkout and ongoing SEO that helps buyers find your products.",
   },
 };
 
@@ -61,42 +61,42 @@ export default function EcommerceDevelopmentServicesPage() {
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Which eCommerce platforms does your ecommerce web development company specialize in?",
+              "name": "Which ecommerce platforms do you work with?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Our ecommerce web development company specializes in high-converting storefronts built on Shopify, Shopify Plus, WooCommerce, and custom headless eCommerce architecture utilizing Next.js and modern React frontends."
+                "text": "We work with Shopify and WooCommerce, and suggest the option that fits your products, budget and daily workflow."
               }
             },
             {
               "@type": "Question",
-              "name": "What makes WTechVerce a premier shopify plus web development company?",
+              "name": "Do you help the store get found on Google?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "As a specialized shopify plus web development company, we construct bespoke Liquid themes, implement checkout extensibility, build private apps, and integrate high-throughput ERP and 3PL logistics networks that withstand extreme flash-sale traffic spikes."
+                "text": "Yes. We work on product and category pages, site structure and technical SEO, then keep improving based on search data."
               }
             },
             {
               "@type": "Question",
-              "name": "Do you offer custom ecommerce development services for businesses with unique requirements?",
+              "name": "Can you build a store with custom features?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, our custom ecommerce development services cater to brands requiring bespoke product customizers, complex recurring subscriptions, multi-vendor marketplaces, and multi-warehouse routing rules that standard platforms cannot accommodate."
+                "text": "Yes. Tell us how you sell, and we will plan the features your store needs around that process."
               }
             },
             {
               "@type": "Question",
-              "name": "What capabilities are included in your B2B ecommerce development services?",
+              "name": "Do you work on B2B stores?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Our B2B ecommerce development services encompass wholesale buyer registration, customer-specific pricing tiers, volume discounts, net 30/60 payment terms, bulk CSV ordering, and automated invoice synchronization with enterprise accounting software."
+                "text": "Yes. A B2B store can include features such as account pricing, bulk orders and quote requests."
               }
             },
             {
               "@type": "Question",
-              "name": "How does headless ecommerce architecture improve online conversion rates?",
+              "name": "What makes a store convert better?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "A headless ecommerce architecture decouples the frontend user experience from backend commerce engines. By leveraging Next.js at the edge, page transitions become instant, reducing cart abandonment and drastically improving Core Web Vitals and organic search rankings."
+                "text": "Fast pages, clear product information, visible delivery and return details and a short checkout all help shoppers buy."
               }
             }
           ]
@@ -121,9 +121,7 @@ export default function EcommerceDevelopmentServicesPage() {
           <p className="text-xl text-gray-300 leading-relaxed mb-6">
             We set up Shopify and WooCommerce stores with clear product pages and a simple checkout, then work on SEO so shoppers can find your products and buy with confidence.
           </p>
-          <p className="text-base text-gray-400 leading-relaxed mb-10">
-            As a full-cycle <strong className="text-white">ecommerce software development company</strong> and recognized <strong className="text-white">shopify plus web development company</strong>, our engineers construct tailored digital commerce experiences, enterprise WooCommerce platforms, and custom headless storefronts backed by bulletproof shopping cart architecture.
-          </p>
+          <p className="text-base text-gray-400 leading-relaxed mb-10">We set up online stores for small and growing businesses, from product pages to checkout, then work on SEO so shoppers can find you.</p>
           <div className="flex flex-wrap gap-4">
             <Button href="/contact" variant="primary" size="lg" filled>
               Launch Your eCommerce Store <ArrowRight className="w-5 h-5 ml-2" />
@@ -148,7 +146,7 @@ export default function EcommerceDevelopmentServicesPage() {
           <div className="absolute bottom-8 left-8 right-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
               <span className="text-xs uppercase tracking-widest text-[#FF8833] font-bold">Conversion Rate Optimization</span>
-              <h3 className="text-xl md:text-2xl font-bold text-white">Engineered for Rapid Checkouts, Low Abandonment &amp; High Average Order Value</h3>
+              <h3 className="text-xl md:text-2xl font-bold text-white">Stores Planned for Easy Shopping and Simple Management</h3>
             </div>
             <span className="text-xs text-gray-400 bg-black/60 backdrop-blur-md px-4 py-2 rounded-full border border-white/10">
               Shopify Plus · Headless Next.js · WooCommerce · B2B
@@ -161,22 +159,16 @@ export default function EcommerceDevelopmentServicesPage() {
           <div>
             <span className="text-[#FF8833] text-xs font-bold uppercase tracking-widest mb-3 block">High-Converting Commerce</span>
             <h2 data-text-reveal className="text-3xl md:text-4xl font-black mb-6">Why Generic Store Templates Destroy Checkout Conversion Rates</h2>
-            <p className="text-gray-400 mb-6 leading-relaxed">
-              In online retail, every 100 milliseconds of page latency directly erodes checkout completion. Off-the-shelf marketplace themes suffer from 40+ unoptimized scripts, slow collection filtering, and rigid checkout funnels that frustrate shoppers. Our <strong className="text-white">ecommerce website design and development services</strong> approach digital retail through performance-first engineering.
-            </p>
-            <p className="text-gray-400 leading-relaxed mb-6">
-              As a dedicated <strong className="text-white">shopify plus development company</strong>, we construct customized shopping experiences, tailored Liquid themes, and modern <strong className="text-white">headless ecommerce architecture</strong> setups that handle heavy promotional traffic surges without checkout crashes or inventory desynchronization.
-            </p>
-            <p className="text-gray-400 leading-relaxed">
-              Furthermore, through our tailored <strong className="text-white">custom ecommerce development services</strong> and enterprise <strong className="text-white">b2b ecommerce development services</strong>, we provide dedicated wholesale portals featuring tier-based pricing matrices, bulk order workflows, and automated ERP inventory synchronization.
-            </p>
+            <p className="text-gray-400 mb-6 leading-relaxed">Slow pages, unclear product details and long checkouts make shoppers leave. A store should answer their questions and make buying simple.</p>
+            <p className="text-gray-400 leading-relaxed mb-6">We build on Shopify or WooCommerce and choose the setup that fits your catalogue, budget and daily work.</p>
+            <p className="text-gray-400 leading-relaxed">When your business needs something specific, we plan custom features around the way you sell.</p>
           </div>
           <div className="grid grid-cols-2 gap-6">
             {[
-              { icon: <Store className="w-6 h-6 text-[#FF8833]" />, title: "Shopify Plus Stores", desc: "Enterprise Shopify Plus development with custom Liquid sections and checkout extensibility." },
-              { icon: <Code2 className="w-6 h-6 text-[#FF8833]" />, title: "Shopify Apps", desc: "Specialized shopify app development services connecting proprietary ERP, CRM, and fulfillment tools." },
-              { icon: <Layers className="w-6 h-6 text-[#FF8833]" />, title: "B2B Wholesale Portals", desc: "Enterprise B2B wholesale portals featuring custom pricing tiers, bulk orders, and invoicing." },
-              { icon: <ShieldCheck className="w-6 h-6 text-[#FF8833]" />, title: "Secure Checkout", desc: "Encrypted payment gateways, multi-currency support, and fraud-prevention workflows." },
+              { icon: <Store className="w-6 h-6 text-[#FF8833]" />, title: "Shopify Plus Stores", desc: "Stores for brands with larger needs." },
+              { icon: <Code2 className="w-6 h-6 text-[#FF8833]" />, title: "Shopify Apps", desc: "Add features your store is missing." },
+              { icon: <Layers className="w-6 h-6 text-[#FF8833]" />, title: "B2B Wholesale Portals", desc: "Account pricing and bulk ordering." },
+              { icon: <ShieldCheck className="w-6 h-6 text-[#FF8833]" />, title: "Secure Checkout", desc: "Payments handled through trusted providers." },
             ].map((item, i) => (
               <div key={i} className="bg-[#0A0F1A] border border-white/5 p-6 rounded-2xl">
                 <div className="mb-4">{item.icon}</div>
@@ -192,9 +184,7 @@ export default function EcommerceDevelopmentServicesPage() {
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-[#FF8833] text-xs font-bold uppercase tracking-widest mb-3 block">Platform Decision Matrix</span>
             <h2 data-text-reveal className="text-3xl md:text-4xl font-black mb-4">Headless &amp; Shopify Plus vs. Standard Off-The-Shelf Stores</h2>
-            <p className="text-gray-400 text-base">
-              Evaluate how modern high-performance commerce stacks compare against generic pre-made commercial storefronts.
-            </p>
+            <p className="text-gray-400 text-base">Compare the common ways to build a store and pick the one that suits your stage.</p>
           </div>
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse border border-white/10 rounded-2xl bg-[#0A0F1A]">
@@ -240,17 +230,13 @@ export default function EcommerceDevelopmentServicesPage() {
         <div className="mb-32">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-[#FF8833] text-xs font-bold uppercase tracking-widest mb-3 block">Complete Commerce Mechanics</span>
-            <h2 data-text-reveal className="text-3xl md:text-4xl font-black mb-4">Enterprise Features Built Into Every Digital Storefront</h2>
-            <p className="text-gray-400 text-base">
-              Every eCommerce platform we deploy comes equipped with enterprise integrations and high-converting retail mechanics.
-            </p>
+            <h2 data-text-reveal className="text-3xl md:text-4xl font-black mb-4">What Your Online Store Can Include</h2>
+            <p className="text-gray-400 text-base">The features below are planned according to your products, market and budget.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             <div className="p-8 border border-white/10 rounded-3xl bg-gradient-to-b from-white/[0.02] to-transparent">
               <h3 className="text-2xl font-bold mb-4 text-white">Seamless Payment Integrations</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Connect global and regional payment gateways effortlessly to cater to customers across North America, Europe, and international markets.
-              </p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-6">Offer payment methods your customers already use. Availability depends on your country and provider.</p>
               <ul className="space-y-2 text-sm text-gray-300">
                 <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#FF8833]" /> Stripe, PayPal, Apple Pay, Google Pay</li>
                 <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#FF8833]" /> Klarna, Afterpay Buy Now Pay Later (BNPL)</li>
@@ -260,24 +246,20 @@ export default function EcommerceDevelopmentServicesPage() {
             <div className="p-8 border border-[#FF8833]/30 rounded-3xl bg-[#FF8833]/5 relative">
               <div className="absolute -top-3 right-6 px-3 py-1 bg-[#FF8833] text-black text-xs font-black uppercase rounded-full tracking-wider">High Conversion</div>
               <h3 className="text-2xl font-bold mb-4 text-white">Frictionless Checkout</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Single-page and accelerated checkout funnels that eliminate cart abandonment and simplify repeat customer re-orders.
-              </p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-6">A short, clear checkout helps shoppers finish their order without confusion.</p>
               <ul className="space-y-2 text-sm text-gray-300">
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#FF8833]" /> Auto-fill address and zip code verification</li>
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#FF8833]" /> Dynamic in-cart upsells and post-purchase offers</li>
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#FF8833]" /> One-click guest checkout with instant account creation</li>
+                <li className="flex items-center gap-2">Address autofill where supported</li>
+                <li className="flex items-center gap-2">Related product offers in the cart</li>
+                <li className="flex items-center gap-2">Guest checkout option</li>
               </ul>
             </div>
             <div className="p-8 border border-white/10 rounded-3xl bg-gradient-to-b from-white/[0.02] to-transparent">
               <h3 className="text-2xl font-bold mb-4 text-white">Inventory &amp; ERP Integration</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Real-time stock synchronization with third-party business tools, 3PL logistics providers, and retail management systems.
-              </p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-6">Keep stock and orders in step with the business tools you already use.</p>
               <ul className="space-y-2 text-sm text-gray-300">
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#FF8833]" /> Real-time 3PL inventory and order dispatch sync</li>
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#FF8833]" /> Automated low-stock alerts &amp; backorder logic</li>
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#FF8833]" /> Custom B2B catalog views and custom invoice generation</li>
+                <li className="flex items-center gap-2">Inventory and dispatch sync</li>
+                <li className="flex items-center gap-2">Low stock alerts and backorder rules</li>
+                <li className="flex items-center gap-2">B2B catalogue views and invoices</li>
               </ul>
             </div>
           </div>
@@ -287,10 +269,8 @@ export default function EcommerceDevelopmentServicesPage() {
         <div className="bg-gradient-to-r from-[#FF8833]/10 to-transparent border border-[#FF8833]/20 rounded-[2.5rem] p-10 md:p-16 mb-32">
           <div className="max-w-3xl">
             <span className="text-[#FF8833] text-xs font-bold uppercase tracking-widest mb-3 block">Why Partner With Us</span>
-            <h2 className="text-3xl md:text-4xl font-black mb-6">eCommerce Architecture Built for Return on Investment</h2>
-            <p className="text-gray-300 mb-8 leading-relaxed">
-              We design every online store from the perspective of both customer conversion and merchant administration, making day-to-day catalog management simple and scalable.
-            </p>
+            <h2 className="text-3xl md:text-4xl font-black mb-6">An Online Store Built to Help You Sell</h2>
+            <p className="text-gray-300 mb-8 leading-relaxed">We look at your store from two sides: what makes buying easy for customers and what makes managing it easy for you.</p>
             <ul className="space-y-4">
               {[
                 "High-performance store engineering with fast catalog rendering and Core Web Vitals optimization.",
@@ -354,33 +334,33 @@ export default function EcommerceDevelopmentServicesPage() {
           </div>
           <div className="space-y-6">
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">Which eCommerce platforms does your ecommerce web development company specialize in?</h4>
+              <h4 className="text-lg font-bold mb-2">Which ecommerce platforms do you work with?</h4>
               <p className="text-gray-400 leading-relaxed">
-                Our ecommerce web development company specializes in high-converting storefronts built on Shopify, Shopify Plus, WooCommerce, and custom headless eCommerce architecture utilizing Next.js and modern React frontends.
+                We work with Shopify and WooCommerce, and suggest the option that fits your products, budget and daily workflow.
               </p>
             </div>
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">What makes WTechVerce a premier shopify plus web development company?</h4>
+              <h4 className="text-lg font-bold mb-2">Do you help the store get found on Google?</h4>
               <p className="text-gray-400 leading-relaxed">
-                As a specialized shopify plus web development company, we construct bespoke Liquid themes, implement checkout extensibility, build private apps, and integrate high-throughput ERP and 3PL logistics networks that withstand extreme flash-sale traffic spikes.
+                Yes. We work on product and category pages, site structure and technical SEO, then keep improving based on search data.
               </p>
             </div>
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">Do you offer custom ecommerce development services for businesses with unique requirements?</h4>
+              <h4 className="text-lg font-bold mb-2">Can you build a store with custom features?</h4>
               <p className="text-gray-400 leading-relaxed">
-                Yes, our custom ecommerce development services cater to brands requiring bespoke product customizers, complex recurring subscriptions, multi-vendor marketplaces, and multi-warehouse routing rules that standard platforms cannot accommodate.
+                Yes. Tell us how you sell, and we will plan the features your store needs around that process.
               </p>
             </div>
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">What capabilities are included in your B2B ecommerce development services?</h4>
+              <h4 className="text-lg font-bold mb-2">Do you work on B2B stores?</h4>
               <p className="text-gray-400 leading-relaxed">
-                Our B2B ecommerce development services encompass wholesale buyer registration, customer-specific pricing tiers, volume discounts, net 30/60 payment terms, bulk CSV ordering, and automated invoice synchronization with enterprise accounting software.
+                Yes. A B2B store can include features such as account pricing, bulk orders and quote requests.
               </p>
             </div>
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">How does headless ecommerce architecture improve online conversion rates?</h4>
+              <h4 className="text-lg font-bold mb-2">What makes a store convert better?</h4>
               <p className="text-gray-400 leading-relaxed">
-                A headless ecommerce architecture decouples the frontend user experience from backend commerce engines. By leveraging Next.js at the edge, page transitions become instant, reducing cart abandonment and drastically improving Core Web Vitals and organic search rankings.
+                Fast pages, clear product information, visible delivery and return details and a short checkout all help shoppers buy.
               </p>
             </div>
           </div>

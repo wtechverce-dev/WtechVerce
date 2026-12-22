@@ -4,7 +4,7 @@ import GSAPScrollAnimations from "@/components/ui/GSAPScrollAnimations";
 export const metadata: Metadata = {
   title: { absolute: "Website, App, SEO & Marketing Services | WTechVerce" },
   description:
-    "Explore our website design, ecommerce store, mobile app, SEO and digital marketing services, built to help your business get found and grow online.",
+    "Explore our website design, ecommerce store, mobile app, SEO and digital marketing services, built to help your business get found and grow.",
   keywords: ["digital agency services", "WTechVerce"],
   alternates: {
     canonical: "https://wtechverce.com/services",
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: { absolute: "Website, App, SEO & Marketing Services | WTechVerce" },
     description:
-      "Explore our website design, ecommerce store, mobile app, SEO and digital marketing services, built to help your business get found and grow online.",
+      "Explore our website design, ecommerce store, mobile app, SEO and digital marketing services, built to help your business get found and grow.",
     url: "https://wtechverce.com/services",
     images: [
       {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: { absolute: "Website, App, SEO & Marketing Services | WTechVerce" },
     description:
-      "Explore our website design, ecommerce store, mobile app, SEO and digital marketing services, built to help your business get found and grow online.",
+      "Explore our website design, ecommerce store, mobile app, SEO and digital marketing services, built to help your business get found and grow.",
     images: ["/og-image.png"],
   },
 };

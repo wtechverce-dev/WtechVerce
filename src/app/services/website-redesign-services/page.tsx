@@ -25,7 +25,7 @@ export default function WebsiteRedesignServicesPage() {
             "@type": "Organization",
             "name": "WTechVerce"
           },
-          "description": "Strategic website overhauls to modernize aesthetics, improve performance, and boost conversions.",
+          "description": "Website redesign for small businesses, with a cleaner layout, better speed and planned redirects.",
           "areaServed": [
             { "@type": "Country", "name": "United States" },
             { "@type": "Country", "name": "United Kingdom" },
@@ -56,17 +56,17 @@ export default function WebsiteRedesignServicesPage() {
 
         <div className="grid md:grid-cols-2 gap-16 mb-32">
           <div>
-            <h2 data-text-reveal className="text-3xl font-black mb-6">Modernize Without Losing SEO</h2>
+            <h2 data-text-reveal className="text-3xl font-black mb-6">A New Look That Keeps Your SEO in Mind</h2>
             <p className="text-gray-400 mb-6 leading-relaxed">
-              The biggest risk of a redesign is losing your hard-earned Google rankings. We perform meticulous URL mapping and 301 redirect planning to ensure your SEO equity transfers perfectly to the new site.
+              A redesign can affect your Google rankings if pages or addresses change without a plan. We map old URLs, set up 301 redirects and check key pages after launch to reduce that risk.
             </p>
           </div>
           <div className="grid grid-cols-2 gap-6">
             {[
-              { icon: <RefreshCw className="w-6 h-6 text-[#FD4F00]" />, title: "UX Audit", desc: "Identify drop-offs." },
-              { icon: <LineChart className="w-6 h-6 text-[#FD4F00]" />, title: "SEO Preservation", desc: "No lost traffic." },
-              { icon: <Code className="w-6 h-6 text-[#FD4F00]" />, title: "Tech Modernization", desc: "Faster frameworks." },
-              { icon: <Shield className="w-6 h-6 text-[#FD4F00]" />, title: "Zero Downtime", desc: "Seamless launch." },
+              { icon: <RefreshCw className="w-6 h-6 text-[#FD4F00]" />, title: "UX Audit", desc: "Find where visitors leave." },
+              { icon: <LineChart className="w-6 h-6 text-[#FD4F00]" />, title: "SEO Preservation", desc: "Redirects and content planned." },
+              { icon: <Code className="w-6 h-6 text-[#FD4F00]" />, title: "Tech Modernization", desc: "A faster, easier to update site." },
+              { icon: <Shield className="w-6 h-6 text-[#FD4F00]" />, title: "Careful Launch", desc: "Tested before it goes live." },
             ].map((item, i) => (
               <div key={i} className="bg-[#0A0F1A] border border-white/5 p-6 rounded-2xl">
                 <div className="mb-4">{item.icon}</div>

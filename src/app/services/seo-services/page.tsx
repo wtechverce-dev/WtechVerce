@@ -9,7 +9,7 @@ import NoiseTexture from "@/components/ui/NoiseTexture";
 export const metadata: Metadata = {
   title: { absolute: "SEO Services for New Business Websites | WTechVerce" },
   description:
-    "Help your new website get found with keyword research, technical fixes, on-page SEO, useful content and clear monthly progress reports.",
+    "Help your new website get found with keyword research, technical fixes, on-page SEO, useful content and clear monthly reports on your progress.",
   keywords: ["SEO services for new business websites", "WTechVerce"],
   alternates: {
     canonical: "https://wtechverce.com/services/seo-services",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: { absolute: "SEO Services for New Business Websites | WTechVerce" },
     description:
-      "Help your new website get found with keyword research, technical fixes, on-page SEO, useful content and clear monthly progress reports.",
+      "Help your new website get found with keyword research, technical fixes, on-page SEO, useful content and clear monthly reports on your progress.",
     url: "https://wtechverce.com/services/seo-services",
     type: "website",
   },
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: { absolute: "SEO Services for New Business Websites | WTechVerce" },
     description:
-      "Help your new website get found with keyword research, technical fixes, on-page SEO, useful content and clear monthly progress reports.",
+      "Help your new website get found with keyword research, technical fixes, on-page SEO, useful content and clear monthly reports on your progress.",
   },
 };
 
@@ -58,34 +58,26 @@ export default function SeoServicesPage() {
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "How long does it take to see results from SEO?",
+              "name": "How long does SEO take to show results?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Most SEO campaigns begin showing measurable organic ranking improvements within 3 to 6 months as domain authority builds, technical crawl errors are resolved, and content clusters gain indexation depth."
+                "text": "It depends on your website, competition and starting point. New sites often need several months before steady impressions and clicks appear."
               }
             },
             {
               "@type": "Question",
-              "name": "What makes WTechVerce a top results digital marketing agency?",
+              "name": "What do your SEO services include?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Unlike agencies fixated on superficial impressions, WTechVerce functions as a top results digital marketing agency focused strictly on bottom-line revenue. We pair corporate performance marketing solutions with advanced data driven SEO campaigns to generate high-intent pipeline."
+                "text": "Keyword research, technical fixes, on-page improvements, content planning, link outreach and regular reporting."
               }
             },
             {
               "@type": "Question",
-              "name": "How do your advanced data driven SEO campaigns drive search engine marketing traffic growth?",
+              "name": "Can SEO help a brand new website?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We combine algorithmic keyword mapping, technical Core Web Vitals optimization, programmatic content clustering, and professional off page link building services to capture first-page Google positions that compound organic search engine marketing traffic growth."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is included in your professional off page link building services?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Our professional off page link building services focus exclusively on white-hat digital PR, editorial guest contributions on high-DR publications, broken link reclamation, and niche-relevant outreach that safely enhances domain authority without search engine penalties."
+                "text": "Yes. A new site benefits from clear page targeting, specific long-tail keywords and useful content from the start."
               }
             }
           ]
@@ -110,9 +102,7 @@ export default function SeoServicesPage() {
           <p className="text-xl text-gray-300 leading-relaxed mb-6">
             A new website needs a clear plan to get found. We research the searches your customers use, fix technical issues, improve your pages and content, and report what changes each month.
           </p>
-          <p className="text-base text-gray-400 leading-relaxed mb-10">
-            As a top results digital marketing agency, we engineer corporate performance marketing solutions, advanced data driven seo campaigns, and professional off page link building services that consistently drive search engine marketing traffic growth that compounds over time.
-          </p>
+          <p className="text-base text-gray-400 leading-relaxed mb-10">We help new and small business websites get found. The work starts with your customers' searches and continues with technical fixes, better pages and clear reporting.</p>
           <div className="flex flex-wrap gap-4">
             <Button href="/contact" variant="primary" size="lg" filled>
               Get a Free Organic Growth Audit <ArrowRight className="w-5 h-5 ml-2" />
@@ -137,7 +127,7 @@ export default function SeoServicesPage() {
           <div className="absolute bottom-8 left-8 right-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
               <span className="text-xs uppercase tracking-widest text-[#a78bfa] font-bold">Top Google Rankings</span>
-              <h3 className="text-xl md:text-2xl font-bold text-white">Ethical, White-Hat SEO Architecture Driven by Search Intent Data</h3>
+              <h3 className="text-xl md:text-2xl font-bold text-white">Honest SEO Built Around What Your Customers Search</h3>
             </div>
             <span className="text-xs text-gray-400 bg-black/60 backdrop-blur-md px-4 py-2 rounded-full border border-white/10">
               GSC Verified · White-Hat
@@ -150,22 +140,16 @@ export default function SeoServicesPage() {
           <div>
             <span className="text-[#a78bfa] text-xs font-bold uppercase tracking-widest mb-3 block">Structural Excellence</span>
             <h2 data-text-reveal className="text-3xl md:text-4xl font-black mb-6">Technical and On-Page SEO Optimization</h2>
-            <p className="text-gray-400 mb-6 leading-relaxed">
-              Google algorithms heavily prioritize technical accessibility and topical depth. Our professional SEO services audit your codebase from the ground up, resolving crawl bottlenecks, eliminating duplicate content errors, and building clean semantic HTML hierarchies.
-            </p>
-            <p className="text-gray-400 leading-relaxed mb-6">
-              We implement comprehensive Schema.org JSON-LD structured data graphs, optimize Core Web Vitals (LCP, INP, and CLS) for rapid page rendering, and formulate keyword-rich internal linking strategies that distribute authority effectively across every key service page.
-            </p>
-            <p className="text-gray-400 leading-relaxed">
-              Every page is crafted around commercial search intent, aligning metadata, headers, and body content to satisfy both Google's search algorithms and the exact questions your buyers are asking.
-            </p>
+            <p className="text-gray-400 mb-6 leading-relaxed">Search engines need to crawl, load and understand your website. We check indexing, speed, mobile usability, links and page structure, then fix what holds the site back.</p>
+            <p className="text-gray-400 leading-relaxed mb-6">We add structured data where it fits, keep the sitemap and robots file in order and connect related pages with useful internal links.</p>
+            <p className="text-gray-400 leading-relaxed">Each page gets one clear topic, with a title, headings and content that answer what a buyer wants to know.</p>
           </div>
           <div className="grid grid-cols-2 gap-6">
             {[
-              { icon: <Search className="w-6 h-6 text-[#a78bfa]" />, title: "Technical Audits", desc: "Crawl depth analysis, canonical URL fixes, and 301 redirect mapping." },
-              { icon: <Cpu className="w-6 h-6 text-[#a78bfa]" />, title: "Core Web Vitals", desc: "Optimizing LCP, FID, and CLS scores for maximum ranking potential." },
-              { icon: <Target className="w-6 h-6 text-[#a78bfa]" />, title: "On-Page Targeting", desc: "Keyword-optimized headers, natural intent matching, and schema markup." },
-              { icon: <BarChart2 className="w-6 h-6 text-[#a78bfa]" />, title: "Content Clusters", desc: "Pillar pages and topic clusters establishing undeniable topical authority." },
+              { icon: <Search className="w-6 h-6 text-[#a78bfa]" />, title: "Technical Audits", desc: "Check crawling, indexing and errors." },
+              { icon: <Cpu className="w-6 h-6 text-[#a78bfa]" />, title: "Core Web Vitals", desc: "Improve loading and page stability." },
+              { icon: <Target className="w-6 h-6 text-[#a78bfa]" />, title: "On-Page Targeting", desc: "Give each page a clear search topic." },
+              { icon: <BarChart2 className="w-6 h-6 text-[#a78bfa]" />, title: "Content Clusters", desc: "Link related pages around one subject." },
             ].map((item, i) => (
               <div key={i} className="bg-[#0A0F1A] border border-white/5 p-6 rounded-2xl">
                 <div className="mb-4">{item.icon}</div>
@@ -181,43 +165,35 @@ export default function SeoServicesPage() {
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-[#a78bfa] text-xs font-bold uppercase tracking-widest mb-3 block">Organic Growth That Compounds</span>
             <h2 data-text-reveal className="text-3xl md:text-4xl font-black mb-4">Drive Organic Traffic with Expert SEO</h2>
-            <p className="text-gray-400 text-base">
-              A comprehensive search strategy combines high-converting commercial keywords with external trust signals.
-            </p>
+            <p className="text-gray-400 text-base">A good search plan combines keyword research, relevant links and regular review.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             <div className="p-8 border border-white/10 rounded-3xl bg-gradient-to-b from-white/[0.02] to-transparent">
               <h3 className="text-2xl font-bold mb-4 text-white">Commercial Keyword Research</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Target high-intent transactional search queries where searchers have clear purchasing intent, bypassing vanity keywords that bring zero pipeline.
-              </p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-6">We look for specific searches from people who need your service, especially phrases a newer website has a realistic chance to compete for.</p>
               <ul className="space-y-2 text-sm text-gray-300">
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#a78bfa]" /> Low competition, high-intent targeting</li>
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#a78bfa]" /> Competitor gap and SERP feature analysis</li>
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#a78bfa]" /> Conversion-led intent mapping</li>
+                <li className="flex items-center gap-2">Specific long-tail keywords</li>
+                <li className="flex items-center gap-2">Competitor and search results review</li>
+                <li className="flex items-center gap-2">Keywords matched to the right page</li>
               </ul>
             </div>
             <div className="p-8 border border-[#4C1D95]/40 rounded-3xl bg-[#4C1D95]/10 relative">
               <div className="absolute -top-3 right-6 px-3 py-1 bg-[#8a4bfa] text-white text-xs font-black uppercase rounded-full tracking-wider">High Authority</div>
               <h3 className="text-2xl font-bold mb-4 text-white">Off-Page Link Building</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Professional off page link building services that secure authoritative editorial mentions on high-DR industry publications.
-              </p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-6">We reach out to relevant websites so your business can earn genuine mentions and links.</p>
               <ul className="space-y-2 text-sm text-gray-300">
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#a78bfa]" /> 100% white-hat digital PR outreach</li>
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#a78bfa]" /> Contextual in-content guest contributions</li>
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#a78bfa]" /> Zero private blog networks (PBNs) or spam</li>
+                <li className="flex items-center gap-2">Honest outreach</li>
+                <li className="flex items-center gap-2">Relevant guest articles</li>
+                <li className="flex items-center gap-2">No private blog networks or spam</li>
               </ul>
             </div>
             <div className="p-8 border border-white/10 rounded-3xl bg-gradient-to-b from-white/[0.02] to-transparent">
               <h3 className="text-2xl font-bold mb-4 text-white">Continuous Monitoring &amp; ROI</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Transparent reporting tied to actual revenue, tracking rankings, organic clicks, and conversions in Google Search Console and GA4.
-              </p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-6">We track impressions, clicks, keyword positions and enquiries, then decide what to improve next.</p>
               <ul className="space-y-2 text-sm text-gray-300">
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#a78bfa]" /> Daily keyword ranking trajectory tracking</li>
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#a78bfa]" /> Monthly organic traffic &amp; conversion reports</li>
-                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#a78bfa]" /> Algorithmic update defense &amp; agility</li>
+                <li className="flex items-center gap-2">Keyword position tracking</li>
+                <li className="flex items-center gap-2">Monthly traffic and enquiry reports</li>
+                <li className="flex items-center gap-2">Adjustments after search updates</li>
               </ul>
             </div>
           </div>
@@ -228,9 +204,7 @@ export default function SeoServicesPage() {
           <div className="max-w-3xl">
             <span className="text-[#a78bfa] text-xs font-bold uppercase tracking-widest mb-3 block">Demonstrated Performance</span>
             <h3 className="text-3xl font-black mb-6">Why Partner With WTechVerce for Professional SEO Services?</h3>
-            <p className="text-gray-300 mb-8 leading-relaxed">
-              We align search engine marketing directly with closed-won enterprise revenue rather than meaningless traffic charts.
-            </p>
+            <p className="text-gray-300 mb-8 leading-relaxed">You get a plan you can understand, work you can see and reports in plain language.</p>
             <ul className="space-y-4">
               {[
                 "Recognized provider of professional SEO services specializing in technology agencies, B2B SaaS, and ecommerce.",
@@ -254,21 +228,21 @@ export default function SeoServicesPage() {
           </div>
           <div className="space-y-6">
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">How long does it take to see results from SEO?</h4>
+              <h4 className="text-lg font-bold mb-2">How long does SEO take to show results?</h4>
               <p className="text-gray-400 leading-relaxed">
-                Most SEO campaigns begin showing measurable organic ranking improvements within 3 to 6 months as domain authority builds, technical crawl errors are resolved, and content clusters gain indexation depth.
+                It depends on your website, competition and starting point. New sites often need several months before steady impressions and clicks appear.
               </p>
             </div>
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">Are your professional off page link building services safe from Google penalties?</h4>
+              <h4 className="text-lg font-bold mb-2">What do your SEO services include?</h4>
               <p className="text-gray-400 leading-relaxed">
-                Yes. We strictly reject private blog networks (PBNs), automated links, and spam directories. Every link is acquired via manual editorial outreach and relevant digital PR, ensuring permanent algorithmic safety.
+                Keyword research, technical fixes, on-page improvements, content planning, link outreach and regular reporting.
               </p>
             </div>
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">Do you provide reporting tied to actual revenue and leads?</h4>
+              <h4 className="text-lg font-bold mb-2">Can SEO help a brand new website?</h4>
               <p className="text-gray-400 leading-relaxed">
-                Yes. As a top results digital marketing agency, our monthly reporting ties organic rankings, clicks, and conversions directly to pipeline value and lead quality in your CRM.
+                Yes. A new site benefits from clear page targeting, specific long-tail keywords and useful content from the start.
               </p>
             </div>
           </div>

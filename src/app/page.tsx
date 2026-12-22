@@ -84,36 +84,36 @@ function PillBtn({ href, children, filled = false }: { href: string; children: R
 
 const faqs = [
   {
-    q: "What Does a Website Development Company Do?",
-    a: "A website development company plans, designs, and builds websites that help businesses establish and grow their online presence. WTechVerce is a website development company and web development agency creating professional business websites, custom websites, responsive web experiences, and eCommerce solutions tailored to each client's goals and requirements."
+    q: "What does a web design and SEO agency do?",
+    a: "It builds your website or online store, then helps people find it through search engine optimization and digital marketing."
   },
   {
-    q: "What Website Development Services Does WTechVerce Offer?",
-    a: "WTechVerce provides website design and development services, custom web development services, WordPress development, and eCommerce website development. We also help businesses improve existing websites through redesigns, content updates, functionality improvements, and ongoing website changes."
+    q: "What services does WTechVerce offer?",
+    a: "Website design, ecommerce stores, mobile apps, SEO and digital marketing for startups and small businesses."
   },
   {
-    q: "Do You Provide Custom Website Development Services?",
-    a: "Yes. WTechVerce provides custom website development services tailored to your business, brand, and functional requirements. Our custom web development solutions include business websites and web applications designed around your project goals, user needs, and specific functionality requirements."
+    q: "Do you build custom websites?",
+    a: "Yes. We plan each website around your business, your customers and what you want visitors to do."
   },
   {
-    q: "Can You Redesign or Update an Existing Website?",
-    a: "Yes. WTechVerce can redesign existing websites, update website content, improve layouts, make requested changes, and add or refine functionality. Whether your website needs a visual refresh, better user experience, or specific improvements, we can work with your existing website and project requirements."
+    q: "Can you redesign my existing website?",
+    a: "Yes. We can refresh the design and content while planning redirects to protect your search visibility."
   },
   {
-    q: "Do You Build eCommerce Websites?",
-    a: "Yes. WTechVerce is an ecommerce web development company helping businesses build professional online stores. Our eCommerce web development solutions include Shopify and WooCommerce development, product pages, user-friendly shopping experiences, and checkout functionality tailored to your business needs."
+    q: "Do you build ecommerce stores?",
+    a: "Yes. We set up online stores with clear product pages and a simple checkout, and can work on their SEO."
   },
   {
-    q: "Do You Offer WordPress Website Development?",
-    a: "Yes. WTechVerce is a WordPress website development company and WordPress web development agency providing professional, manageable WordPress websites for businesses. We create custom WordPress websites, develop tailored themes, and improve existing websites according to your design and functionality requirements."
+    q: "Do you offer WordPress websites?",
+    a: "Yes. We build WordPress websites that your team can update easily."
   },
   {
-    q: "Do You Build Responsive Websites?",
-    a: "Yes. WTechVerce builds websites that work smoothly across desktops, tablets, and mobile devices. Our website development services focus on adaptable layouts, clear navigation, consistent user experiences, and reliable functionality across different screen sizes."
+    q: "Do you help with SEO after launch?",
+    a: "Yes. We offer ongoing SEO, including keyword research, content, technical fixes and reporting."
   },
   {
-    q: "How Much Do Custom Website Development Services Cost?",
-    a: "The cost of custom website development services depends on your website's size, design requirements, functionality, integrations, and overall project scope. Contact WTechVerce with your requirements to discuss a suitable website solution and project estimate."
+    q: "How much does a website cost?",
+    a: "It depends on the size of the site, the features, the content and the design work. Share your requirements for a quote."
   }
 ];
 
@@ -404,7 +404,7 @@ export default function Home() {
                     <Cpu className="w-6 h-6" />
                   </motion.div>
                 <h3 className="text-3xl font-black text-white mb-4">Custom Web Development Services</h3>
-                 <p className="text-gray-400 mb-8 leading-relaxed">We create custom websites and web applications with responsive layouts, reliable performance, and functionality tailored to your business requirements.</p>
+                 <p className="text-gray-400 mb-8 leading-relaxed">Business websites planned around your customers, built to load fast and ready for SEO.</p>
                  <PillBtn href="/services/web-development-services"><span className="flex items-center gap-2">Explore Web Development <ArrowRight className="w-4 h-4" /></span></PillBtn>
                 </div>
               </div>
@@ -450,7 +450,7 @@ export default function Home() {
                     <Smartphone className="w-5 h-5" />
                   </div>
                 <h3 className="text-2xl font-black text-white mb-2">WordPress Development</h3>
-             <p className="text-gray-400 text-sm">We provide professional WordPress website development as a WordPress web development agency, creating custom WordPress websites, tailored themes, and responsive website solutions that meet your business requirements.</p>
+             <p className="text-gray-400 text-sm">Easy to edit WordPress websites with custom design and on-page SEO setup.</p>
                 </div>
               </a>
             </FadeIn>
@@ -477,7 +477,7 @@ export default function Home() {
                     </motion.div>
                     <div>
                      <h3 className="text-2xl md:text-3xl font-black text-white mb-2">eCommerce Web Development</h3>
-                    <p className="text-gray-300 text-base md:text-lg leading-relaxed max-w-xl">As an ecommerce web development company, WTechVerce builds professional eCommerce websites with user-friendly shopping experiences, streamlined product pages, and secure checkout functionality to help businesses grow their online stores.</p>
+                    <p className="text-gray-300 text-base md:text-lg leading-relaxed max-w-xl">Online stores with clear product pages, simple checkout and SEO to help shoppers find you.</p>
                     </div>
                   </div>
                   <div className="mt-6 sm:mt-0">
@@ -532,10 +532,10 @@ export default function Home() {
               </TextRevealHeading>
               <div className="space-y-6 mb-10">
                 {[
-                 { title: "Custom Website Development", desc: "We create professional websites tailored to your brand, business goals, and audience, with responsive layouts and user-friendly experiences." },
-                { title: "Flexible Engagement Models", desc: "From new website projects to redesigns and ongoing improvements, we offer flexible website development solutions that fit your business requirements." },
-                 { title: "Responsive Web Development", desc: "We build websites that deliver consistent browsing experiences across desktops, tablets, and mobile devices, helping visitors navigate your business with ease." },
-                { title: "Performance-Focused Websites", desc: "Our websites focus on fast loading, clean page structures, smooth navigation, and reliable functionality to create a better experience for your visitors." },
+                 { title: "Custom Website Development", desc: "Websites planned around your brand, your customers and the actions you want them to take." },
+                { title: "Flexible Engagement Models", desc: "Start with a new website, a redesign or ongoing SEO and marketing support." },
+                 { title: "Responsive Web Development", desc: "Pages that are easy to read and use on phones, tablets and desktops." },
+                { title: "Performance-Focused Websites", desc: "Fast loading pages with a clean structure that visitors and search engines can follow." },
                 ].map((item, i) => (
                   <motion.div key={i} initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: i * 0.08 }} className="flex gap-4 items-start">
                     <div className="mt-1 w-6 h-6 rounded-full bg-[#6C24FA]/20 flex items-center justify-center text-[#6C24FA] shrink-0">
@@ -660,10 +660,10 @@ export default function Home() {
 
         <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-4 gap-5">
         {[
-  { num: "01", title: "Website Planning", desc: "We understand your business goals, target audience, website requirements, and page structure to establish a clear development plan.", icon: <Search className="w-6 h-6" />, color: "#FD4F00" },
-  { num: "02", title: "Website Design", desc: "We create user-friendly website layouts with clear navigation, responsive design, and visual elements aligned with your brand identity.", icon: <Target className="w-6 h-6" />, color: "#6C24FA" },
-  { num: "03", title: "Website Development", desc: "Our team builds your website with clean code, responsive layouts, functional features, and a consistent experience across devices.", icon: <Code className="w-6 h-6" />, color: "#FD4F00" },
-  { num: "04", title: "Testing & Launch", desc: "We review website functionality, test responsive layouts, check performance, and prepare your website for a smooth launch.", icon: <Star className="w-6 h-6" />, color: "#6C24FA" },
+  { num: "01", title: "Website Planning", desc: "We learn your goals, audience and target searches, then plan the pages.", icon: <Search className="w-6 h-6" />, color: "#FD4F00" },
+  { num: "02", title: "Website Design", desc: "We design clear layouts that guide visitors to contact you or buy.", icon: <Target className="w-6 h-6" />, color: "#6C24FA" },
+  { num: "03", title: "Website Development", desc: "We build the site with clean code, mobile friendly pages and on-page SEO basics.", icon: <Code className="w-6 h-6" />, color: "#FD4F00" },
+  { num: "04", title: "Testing & Launch", desc: "We test forms, links and layouts, launch the site and set up tracking.", icon: <Star className="w-6 h-6" />, color: "#6C24FA" },
 ].map((step, i) => (
             <motion.div key={i}
               initial={{ opacity: 0, y: 60 }}

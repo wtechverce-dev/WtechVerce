@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   template: "%s | WTechVerce",
 },
  description:
-  "WTechVerce builds websites, online stores and apps, then grows them with SEO and digital marketing for small businesses and startups worldwide.",
+  "WTechVerce builds websites, online stores and apps, then grows them with SEO and digital marketing for small firms and startups worldwide.",
   keywords: ["web design and SEO agency for small businesses", "WTechVerce"],
   authors: [{ name: "WTechVerce", url: "https://wtechverce.com" }],
   creator: "WTechVerce",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     siteName: "WTechVerce",
    title: { absolute: "Web Design & SEO Agency for Small Businesses | WTechVerce" },
 description:
-  "WTechVerce builds websites, online stores and apps, then grows them with SEO and digital marketing for small businesses and startups worldwide.",
+  "WTechVerce builds websites, online stores and apps, then grows them with SEO and digital marketing for small firms and startups worldwide.",
     images: [
       {
         url: "/og-image.png",
@@ -64,7 +64,7 @@ description:
     creator: "@wtechverce",
    title: { absolute: "Web Design & SEO Agency for Small Businesses | WTechVerce" },
 description:
-  "WTechVerce builds websites, online stores and apps, then grows them with SEO and digital marketing for small businesses and startups worldwide.",
+  "WTechVerce builds websites, online stores and apps, then grows them with SEO and digital marketing for small firms and startups worldwide.",
     images: ["/og-image.png"],
   },
 

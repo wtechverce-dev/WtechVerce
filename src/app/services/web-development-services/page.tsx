@@ -9,7 +9,7 @@ import NoiseTexture from "@/components/ui/NoiseTexture";
 export const metadata: Metadata = {
   title: { absolute: "Custom Website Development for Small Business | WTechVerce" },
   description:
-    "Get a fast, mobile friendly custom website planned around your customers, with clean page structure and search basics ready from launch day.",
+    "Get a fast, mobile friendly custom website planned around your customers, with clean page structure and search basics ready from your launch day.",
   keywords: ["custom website development for small business", "WTechVerce"],
   alternates: {
     canonical: "https://wtechverce.com/services/web-development-services",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: { absolute: "Custom Website Development for Small Business | WTechVerce" },
     description:
-      "Get a fast, mobile friendly custom website planned around your customers, with clean page structure and search basics ready from launch day.",
+      "Get a fast, mobile friendly custom website planned around your customers, with clean page structure and search basics ready from your launch day.",
     url: "https://wtechverce.com/services/web-development-services",
     type: "website",
   },
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: { absolute: "Custom Website Development for Small Business | WTechVerce" },
     description:
-      "Get a fast, mobile friendly custom website planned around your customers, with clean page structure and search basics ready from launch day.",
+      "Get a fast, mobile friendly custom website planned around your customers, with clean page structure and search basics ready from your launch day.",
   },
 };
 
@@ -58,42 +58,42 @@ export default function WebDevelopmentServicesPage() {
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Why hire a custom website development company instead of using a pre-made template?",
+              "name": "Why choose a custom website over a template?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Pre-made templates ship with bloated scripts, restrictive layouts, and third-party plugin vulnerabilities that limit search visibility and growth. Working with a custom website development company gives you clean semantic code built on Next.js and React, tailored UX tailored to conversion, stronger Core Web Vitals optimization, and 100% source code ownership."
+                "text": "A custom website is planned around your customers and goals, so you are not limited by a fixed layout or extra features."
               }
             },
             {
               "@type": "Question",
-              "name": "What factors influence custom web application development cost?",
+              "name": "What affects the cost of a website?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Custom web application development cost depends on feature scope, third-party API integrations, user roles and authentication, database architecture, and custom dashboard complexity. Simple marketing sites start around $1,500–$5,000, while interactive web apps typically range from $10,000–$40,000+."
+                "text": "The number of pages, custom features, integrations, content and design work all affect the price."
               }
             },
             {
               "@type": "Question",
-              "name": "Do you provide white label web development services for agency partners?",
+              "name": "Do you work with other agencies?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Our white label web development services support digital marketing firms, design studios, and consultancies that need dependable frontend and backend engineers under strict NDA confidentiality and direct Slack/Jira collaboration."
+                "text": "Yes, we can discuss white label website work for agency partners."
               }
             },
             {
               "@type": "Question",
-              "name": "Can you build customized web portals and internal business dashboards?",
+              "name": "Can you build customer portals and dashboards?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. As an experienced web portal development company, we build role-based client portals, vendor management hubs, booking dashboards, and cloud web applications engineered around your exact daily workflows."
+                "text": "Yes. We can plan and build portals and internal dashboards around your workflow."
               }
             },
             {
               "@type": "Question",
-              "name": "How does WTechVerce collaborate with clients across US and UK timezones?",
+              "name": "Can you work with clients in other countries?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Our team schedules daily working-hour overlap with US Eastern and UK timezones, conducts weekly sprint video demos, and shares real-time GitHub and Jira progress so remote stakeholders always have full visibility."
+                "text": "Yes. We work online and agree on meeting times and updates that suit your time zone."
               }
             }
           ]
@@ -118,9 +118,7 @@ export default function WebDevelopmentServicesPage() {
           <p className="text-xl text-gray-300 leading-relaxed mb-6">
             Your website should load fast, explain what you do and make it easy to get in touch. We plan and build custom, mobile friendly websites around your customers, with search basics in place from launch day.
           </p>
-          <p className="text-base text-gray-400 leading-relaxed mb-10">
-            Whether you are launching a bespoke web application with React and Next.js, building an interactive customer portal, or hiring a technical partner for white label web development services, our senior engineers deliver clean, maintainable codebases you own outright.
-          </p>
+          <p className="text-base text-gray-400 leading-relaxed mb-10">From business websites to web applications, we plan and build around what your customers need to do.</p>
           <div className="flex flex-wrap gap-4">
             <Button href="/contact" variant="primary" size="lg" filled>
               Get a Custom Web Quote <ArrowRight className="w-5 h-5 ml-2" />
@@ -145,7 +143,7 @@ export default function WebDevelopmentServicesPage() {
           <div className="absolute bottom-8 left-8 right-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
               <span className="text-xs uppercase tracking-widest text-[#FD4F00] font-bold">Engineered for Conversions</span>
-              <h3 className="text-xl md:text-2xl font-bold text-white">Full-Stack Web Architecture Built for Core Web Vitals &amp; Scale</h3>
+              <h3 className="text-xl md:text-2xl font-bold text-white">Fast, Clear Websites Built on Modern Technology</h3>
             </div>
             <span className="text-xs text-gray-400 bg-black/60 backdrop-blur-md px-4 py-2 rounded-full border border-white/10">
               Next.js 16 · React 19 · TypeScript
@@ -157,23 +155,17 @@ export default function WebDevelopmentServicesPage() {
         <div className="grid md:grid-cols-2 gap-16 mb-32">
           <div>
             <span className="text-[#FD4F00] text-xs font-bold uppercase tracking-widest mb-3 block">Who This Is Built For</span>
-            <h2 data-text-reveal className="text-3xl md:text-4xl font-black mb-6">Custom Web Development Services Designed Around Business Outcomes</h2>
-            <p className="text-gray-400 mb-6 leading-relaxed">
-              Your website should be your highest-performing sales rep, not a maintenance headache. Our custom web development services and <strong className="text-white">custom web application development services</strong> align clean semantic SEO structure with clear buyer journeys. As an experienced <strong className="text-white">responsive web development company</strong>, we ensure search visitors actually turn into qualified inquiries.
-            </p>
-            <p className="text-gray-400 leading-relaxed mb-6">
-              Instead of forcing your brand into generic templates, our <strong className="text-white">custom website development services</strong> and website design and development services pair custom UI architecture with resilient backend engineering—avoiding plugin bloat, unexpected downtime, and layout bottlenecks on mobile devices.
-            </p>
-            <p className="text-gray-400 leading-relaxed">
-              We serve growing companies seeking affordable web development services and high-impact <strong className="text-white">website development for small business</strong>, mid-market teams requiring <strong className="text-white">custom web app development</strong> and <strong className="text-white">custom web portal development</strong>, and agencies scaling delivery through white label partnerships. As a premier <strong className="text-white">bespoke web application development company</strong> specializing in <strong className="text-white">bespoke web application development</strong>, we build digital assets that stand out.
-            </p>
+            <h2 data-text-reveal className="text-3xl md:text-4xl font-black mb-6">Custom Website Development Around Your Goals</h2>
+            <p className="text-gray-400 mb-6 leading-relaxed">Your website should explain your offer and make the next step easy.</p>
+            <p className="text-gray-400 leading-relaxed mb-6">We plan pages and features for your business instead of forcing it into a fixed template.</p>
+            <p className="text-gray-400 leading-relaxed">We work with startups and small businesses that want a website they can grow.</p>
           </div>
           <div className="grid grid-cols-2 gap-6">
             {[
-              { icon: <Layout className="w-6 h-6 text-[#FD4F00]" />, title: "Bespoke Web Applications", desc: "As a web application development company, we build interactive Next.js and React platforms tailored to custom workflows." },
-              { icon: <Globe2 className="w-6 h-6 text-[#FD4F00]" />, title: "Custom Web Portals", desc: "Dedicated web portal development company solutions for client accounts, vendor onboarding, and live operations." },
-              { icon: <Server className="w-6 h-6 text-[#FD4F00]" />, title: "Search-Ready Architecture", desc: "A web development and SEO company foundation featuring structured Schema.org markup and responsive layouts." },
-              { icon: <Zap className="w-6 h-6 text-[#FD4F00]" />, title: "White Label Engineering", desc: "Reliable white label web development agency pods giving marketing firms full-stack capacity under NDA." },
+              { icon: <Layout className="w-6 h-6 text-[#FD4F00]" />, title: "Bespoke Web Applications", desc: "Web apps built around your process." },
+              { icon: <Globe2 className="w-6 h-6 text-[#FD4F00]" />, title: "Custom Web Portals", desc: "Secure areas for customers or staff." },
+              { icon: <Server className="w-6 h-6 text-[#FD4F00]" />, title: "Search-Ready Architecture", desc: "Clean structure that search engines can follow." },
+              { icon: <Zap className="w-6 h-6 text-[#FD4F00]" />, title: "White Label Engineering", desc: "Development support for agency partners." },
             ].map((item, i) => (
               <div key={i} className="bg-[#0A0F1A] border border-white/5 p-6 rounded-2xl">
                 <div className="mb-4">{item.icon}</div>
@@ -188,17 +180,13 @@ export default function WebDevelopmentServicesPage() {
         <div className="mb-32">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-[#FD4F00] text-xs font-bold uppercase tracking-widest mb-3 block">Full-Stack Matrix</span>
-            <h2 data-text-reveal className="text-3xl md:text-4xl font-black mb-4">Modern Web Development Technologies We Leverage</h2>
-            <p className="text-gray-400 text-base">
-              We select battle-tested frameworks based on your exact workload—never locking you into proprietary builders.
-            </p>
+            <h2 data-text-reveal className="text-3xl md:text-4xl font-black mb-4">Technologies We Use</h2>
+            <p className="text-gray-400 text-base">We choose tools according to your project, budget and maintenance needs.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             <div className="p-8 border border-white/10 rounded-3xl bg-gradient-to-b from-white/[0.02] to-transparent">
               <h3 className="text-2xl font-bold mb-4 text-white">Frontend Engineering</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Responsive web development from a recognized <strong className="text-white">react js application development company</strong> with React JS application architecture, Next.js App Router, TypeScript, and fluid mobile-first UI.
-              </p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-6">Mobile friendly interfaces that are easy to use.</p>
               <ul className="space-y-2 text-sm text-gray-300">
                 <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#FD4F00]" /> Server-rendered Next.js &amp; React 19 interfaces</li>
                 <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#FD4F00]" /> Strict TypeScript contracts &amp; WCAG accessibility</li>
@@ -208,9 +196,7 @@ export default function WebDevelopmentServicesPage() {
             <div className="p-8 border border-[#FD4F00]/30 rounded-3xl bg-[#FD4F00]/5 relative">
               <div className="absolute -top-3 right-6 px-3 py-1 bg-[#FD4F00] text-white text-xs font-black uppercase rounded-full tracking-wider">Scalable Backend</div>
               <h3 className="text-2xl font-bold mb-4 text-white">APIs &amp; Data Systems</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Secure backend microservices delivered as a <strong className="text-white">custom python web development company</strong>, <strong className="text-white">laravel website development company</strong>, and reliable provider of <strong className="text-white">php website development services</strong>.
-              </p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-6">Backends and data connections for the features your site needs.</p>
               <ul className="space-y-2 text-sm text-gray-300">
                 <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#FD4F00]" /> Node.js, Express &amp; custom Python APIs</li>
                 <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#FD4F00]" /> Laravel &amp; modern PHP application architecture</li>
@@ -219,9 +205,7 @@ export default function WebDevelopmentServicesPage() {
             </div>
             <div className="p-8 border border-white/10 rounded-3xl bg-gradient-to-b from-white/[0.02] to-transparent">
               <h3 className="text-2xl font-bold mb-4 text-white">Portals &amp; Headless CMS</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-6">
-                Customized web application development connecting client dashboards with headless content editors and legacy systems.
-              </p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-6">Customer portals and content systems your team can manage.</p>
               <ul className="space-y-2 text-sm text-gray-300">
                 <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#FD4F00]" /> Role-based client &amp; vendor portal dashboards</li>
                 <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-[#FD4F00]" /> Headless Sanity, Strapi &amp; decoupled WordPress CMS</li>
@@ -235,10 +219,8 @@ export default function WebDevelopmentServicesPage() {
         <div className="mb-32">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <span className="text-[#FD4F00] text-xs font-bold uppercase tracking-widest mb-3 block">Architectural Comparison</span>
-            <h2 data-text-reveal className="text-3xl md:text-4xl font-black mb-4">Custom Web Development vs. Pre-Made Templates</h2>
-            <p className="text-gray-400 text-base">
-              Understand why growing businesses outgrow generic templates and invest in bespoke web engineering.
-            </p>
+            <h2 data-text-reveal className="text-3xl md:text-4xl font-black mb-4">Custom Website vs. Ready-Made Template</h2>
+            <p className="text-gray-400 text-base">See when a template is enough and when a custom build makes sense.</p>
           </div>
           <div className="overflow-x-auto bg-[#0A0F1A] border border-white/10 rounded-3xl">
             <table className="w-full text-sm text-left">
@@ -276,10 +258,8 @@ export default function WebDevelopmentServicesPage() {
         <div className="bg-gradient-to-r from-[#FD4F00]/10 to-transparent border border-[#FD4F00]/20 rounded-[2.5rem] p-10 md:p-16 mb-32">
           <div className="max-w-3xl">
             <span className="text-[#FD4F00] text-xs font-bold uppercase tracking-widest mb-3 block">Delivery Standards</span>
-            <h2 className="text-3xl md:text-4xl font-black mb-6">How Our Web Development Agency Keeps Projects Predictable</h2>
-            <p className="text-gray-300 mb-8 leading-relaxed">
-              From startups in North America and the UK to agencies outsourcing overflow builds, every engagement runs on transparent two-week sprints, shared staging URLs, and direct Slack access to your lead engineers.
-            </p>
+            <h2 className="text-3xl md:text-4xl font-black mb-6">How We Keep Projects on Track</h2>
+            <p className="text-gray-300 mb-8 leading-relaxed">We work online, agree on milestones and share progress at each stage.</p>
             <ul className="space-y-4">
               {[
                 "Line-item milestones and transparent custom web application development cost scoping before coding starts.",
@@ -364,33 +344,33 @@ export default function WebDevelopmentServicesPage() {
           </div>
           <div className="space-y-6">
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">Why hire a custom website development company instead of using a pre-made template?</h4>
+              <h4 className="text-lg font-bold mb-2">Why choose a custom website over a template?</h4>
               <p className="text-gray-400 leading-relaxed">
-                Pre-made templates ship with bloated scripts, restrictive layouts, and third-party plugin vulnerabilities that limit search visibility and growth. Working with a custom website development company gives you clean semantic code built on Next.js and React, tailored UX tailored to conversion, stronger Core Web Vitals optimization, and 100% source code ownership.
+                A custom website is planned around your customers and goals, so you are not limited by a fixed layout or extra features.
               </p>
             </div>
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">What factors influence custom web application development cost?</h4>
+              <h4 className="text-lg font-bold mb-2">What affects the cost of a website?</h4>
               <p className="text-gray-400 leading-relaxed">
-                Custom web application development cost depends on feature scope, third-party API integrations, user roles and authentication, database architecture, and custom dashboard complexity. Simple marketing sites start around $1,500–$5,000, while interactive web apps typically range from $10,000–$40,000+.
+                The number of pages, custom features, integrations, content and design work all affect the price.
               </p>
             </div>
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">Do you provide white label web development services for agency partners?</h4>
+              <h4 className="text-lg font-bold mb-2">Do you work with other agencies?</h4>
               <p className="text-gray-400 leading-relaxed">
-                Yes. Our white label web development services support digital marketing firms, design studios, and consultancies that need dependable frontend and backend engineers under strict NDA confidentiality and direct Slack/Jira collaboration.
+                Yes, we can discuss white label website work for agency partners.
               </p>
             </div>
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">Can you build customized web portals and internal business dashboards?</h4>
+              <h4 className="text-lg font-bold mb-2">Can you build customer portals and dashboards?</h4>
               <p className="text-gray-400 leading-relaxed">
-                Yes. As an experienced web portal development company, we build role-based client portals, vendor management hubs, booking dashboards, and cloud web applications engineered around your exact daily workflows.
+                Yes. We can plan and build portals and internal dashboards around your workflow.
               </p>
             </div>
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">How does WTechVerce collaborate with clients across US and UK timezones?</h4>
+              <h4 className="text-lg font-bold mb-2">Can you work with clients in other countries?</h4>
               <p className="text-gray-400 leading-relaxed">
-                Our team schedules daily working-hour overlap with US Eastern and UK timezones, conducts weekly sprint video demos, and shares real-time GitHub and Jira progress so remote stakeholders always have full visibility.
+                Yes. We work online and agree on meeting times and updates that suit your time zone.
               </p>
             </div>
           </div>

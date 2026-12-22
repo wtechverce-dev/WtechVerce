@@ -60,42 +60,42 @@ export default function WordPressDevelopmentServicesPage() {
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Why choose custom WordPress website development instead of pre-made commercial themes?",
+              "name": "Why choose a custom theme over a ready-made one?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Commercial themes and visual page builders load megabytes of unneeded scripts, resulting in poor Core Web Vitals and security vulnerabilities. Our custom WordPress website development utilizes clean, hand-coded PHP templates and native Gutenberg blocks that pass Core Web Vitals audits and deliver peak SEO crawlability."
+                "text": "A custom theme includes only what your business needs, which keeps the site easier to manage and often faster."
               }
             },
             {
               "@type": "Question",
-              "name": "Why wordpress website development over proprietary CMS platforms like Webflow or Wix?",
+              "name": "Why use WordPress for a business website?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "When evaluating why wordpress website development is preferred by growing businesses, the primary factors are 100% data ownership, zero vendor lock-in, infinite custom plugin extensibility, and the ability to host your data on any cloud infrastructure worldwide."
+                "text": "It lets your team edit content easily, has a large plugin ecosystem and gives you control over your website."
               }
             },
             {
               "@type": "Question",
-              "name": "What services does your custom wordpress plugin development company provide?",
+              "name": "Do you build custom WordPress plugins?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Our custom wordpress plugin development company provides secure, object-oriented plugin architecture tailored to your specific business logic, third-party API synchronizations, CRM integrations, and automated payment gateway workflows without bloating your database."
+                "text": "Yes. When an existing plugin does not fit, we can build the feature your business needs."
               }
             },
             {
               "@type": "Question",
-              "name": "Can a woocommerce website development company scale an online store to thousands of products?",
+              "name": "Can WooCommerce handle a large catalogue?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, as a specialized woocommerce website development company, we optimize database schemas, implement Redis object caching, configure Elasticsearch product search, and streamline checkout funnels for high-volume enterprise stores."
+                "text": "Yes, with suitable hosting, a lean setup and regular maintenance."
               }
             },
             {
               "@type": "Question",
-              "name": "How does WTechVerce deliver custom wordpress web development without risking downtime or traffic loss?",
+              "name": "Will a rebuild affect my current traffic?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Our custom wordpress web development process uses staging environments, strict database migration scripts, comprehensive 301 URL redirect maps, and automated SEO schema preservation to ensure a zero-downtime transition."
+                "text": "Rankings can move after any rebuild. We reduce the risk by mapping redirects, keeping useful content and testing before launch."
               }
             }
           ]
@@ -120,9 +120,7 @@ export default function WordPressDevelopmentServicesPage() {
           <p className="text-xl text-gray-300 leading-relaxed mb-6">
             Get a WordPress website your team can update without a developer. We design custom themes, keep plugins lean and set up on-page SEO, so your site stays fast, secure and easy to find.
           </p>
-          <p className="text-base text-gray-400 leading-relaxed mb-10">
-            From bespoke WordPress theme development and enterprise WooCommerce engineering to custom plugins and decoupled headless CMS setups, our full-stack engineers craft clean PHP and React solutions that make content management fast, scalable, and effortless.
-          </p>
+          <p className="text-base text-gray-400 leading-relaxed mb-10">We design WordPress themes, plugins and online stores that your team can manage with ease.</p>
           <div className="flex flex-wrap gap-4">
             <Button href="/contact" variant="primary" size="lg" filled>
               Start Your WordPress Project <ArrowRight className="w-5 h-5 ml-2" />
@@ -137,23 +135,17 @@ export default function WordPressDevelopmentServicesPage() {
         <div className="grid md:grid-cols-2 gap-16 mb-32">
           <div>
             <span className="text-[#6C24FA] text-xs font-bold uppercase tracking-widest mb-3 block">Bespoke CMS Engineering</span>
-            <h2 data-text-reveal className="text-3xl font-black mb-6">Why Businesses Choose Custom WordPress Development</h2>
-            <p className="text-gray-400 mb-6 leading-relaxed">
-              Anyone can install an off-the-shelf commercial theme, but generic setups quickly bog down under heavy traffic, create severe security vulnerabilities, and fail Google’s Core Web Vitals metrics. As a dedicated <strong className="text-white">custom wordpress development company</strong>, we engineer lightweight platforms with zero unnecessary dependencies.
-            </p>
-            <p className="text-gray-400 leading-relaxed mb-6">
-              By writing clean, semantic template files and native Gutenberg blocks, our <strong className="text-white">custom wordpress website development</strong> gives non-technical marketing teams intuitive editorial control while ensuring page loads remain optimized on all devices. When considering <strong className="text-white">why wordpress website development</strong> remains the leading CMS choice, complete data ownership and limitless adaptability stand supreme.
-            </p>
-            <p className="text-gray-400 leading-relaxed">
-              From high-traffic corporate blogs and membership directories to global enterprise stores, our <strong className="text-white">wordpress cms development services</strong> and high-performance <strong className="text-white">custom wordpress web development</strong> combine robust backend data schemas with modern frontend performance.
-            </p>
+            <h2 data-text-reveal className="text-3xl font-black mb-6">Why Choose a Custom WordPress Website</h2>
+            <p className="text-gray-400 mb-6 leading-relaxed">A ready-made theme is quick to install, but it often carries features you never use and limits what you can change.</p>
+            <p className="text-gray-400 leading-relaxed mb-6">Clean templates and a lean plugin list make your site easier to maintain and update.</p>
+            <p className="text-gray-400 leading-relaxed">Whether you need a blog, a company site or a store, we plan it around your goals.</p>
           </div>
           <div className="grid grid-cols-2 gap-6">
             {[
-              { icon: <Layout className="w-6 h-6 text-[#6C24FA]" />, title: "Custom Themes", desc: "Bespoke custom WordPress development using Advanced Custom Fields (ACF Pro) and native blocks." },
-              { icon: <Code2 className="w-6 h-6 text-[#6C24FA]" />, title: "Custom Plugins", desc: "Crafted by an expert custom wordpress plugin development company for proprietary business logic." },
-              { icon: <ShoppingCart className="w-6 h-6 text-[#6C24FA]" />, title: "WooCommerce Stores", desc: "Full-scale woocommerce website development company solutions with optimized checkout funnels." },
-              { icon: <Zap className="w-6 h-6 text-[#6C24FA]" />, title: "Headless WordPress", desc: "Decoupled WordPress CMS development with lightning-fast Next.js frontend rendering." },
+              { icon: <Layout className="w-6 h-6 text-[#6C24FA]" />, title: "Custom Themes", desc: "A design made for your content." },
+              { icon: <Code2 className="w-6 h-6 text-[#6C24FA]" />, title: "Custom Plugins", desc: "Features built around your workflow." },
+              { icon: <ShoppingCart className="w-6 h-6 text-[#6C24FA]" />, title: "WooCommerce Stores", desc: "Sell products from your WordPress site." },
+              { icon: <Zap className="w-6 h-6 text-[#6C24FA]" />, title: "Headless WordPress", desc: "WordPress editing with a separate frontend." },
             ].map((item, i) => (
               <div key={i} className="bg-[#0A0F1A] border border-white/5 p-6 rounded-2xl hover:border-[#6C24FA]/30 transition-colors">
                 <div className="mb-4">{item.icon}</div>
@@ -169,9 +161,7 @@ export default function WordPressDevelopmentServicesPage() {
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-[#6C24FA] text-xs font-bold uppercase tracking-widest mb-3 block">Performance Comparison</span>
             <h2 data-text-reveal className="text-3xl md:text-4xl font-black mb-4">Bespoke Custom WordPress vs. Bloated Commercial Themes</h2>
-            <p className="text-gray-400 text-base">
-              See the direct commercial and technical advantages of hand-crafted WordPress engineering over heavy page builders like Elementor or Divi.
-            </p>
+            <p className="text-gray-400 text-base">See how a custom build compares with a ready-made theme.</p>
           </div>
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse border border-white/10 rounded-2xl bg-[#0A0F1A]">
@@ -217,63 +207,49 @@ export default function WordPressDevelopmentServicesPage() {
         <div className="mb-32">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-[#6C24FA] text-xs font-bold uppercase tracking-widest mb-3 block">Engineering Capabilities</span>
-            <h2 data-text-reveal className="text-3xl md:text-4xl font-black mb-4">Enterprise WordPress Development &amp; CMS Solutions</h2>
-            <p className="text-gray-400 text-base">
-              We provide comprehensive <strong className="text-white">wordpress plugin development services</strong>, theme engineering, and headless architecture for ambitious brands.
-            </p>
+            <h2 data-text-reveal className="text-3xl md:text-4xl font-black mb-4">WordPress Development Services</h2>
+            <p className="text-gray-400 text-base">We build themes and plugins, set up stores, move existing sites and look after security.</p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             <div className="p-8 border border-white/10 rounded-3xl bg-[#0A0F1A] hover:border-[#6C24FA]/40 transition-colors">
               <Layout className="w-10 h-10 text-[#6C24FA] mb-6" />
               <h3 className="text-xl font-bold text-white mb-3">Custom Theme Engineering</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-4">
-                Pixel-perfect translation of Figma designs into clean PHP and modern CSS/Tailwind templates with zero visual page builder drag.
-              </p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-4">Your approved design turned into an editable theme.</p>
               <span className="text-xs text-[#6C24FA] font-semibold">ACF Pro · Gutenberg Blocks · Tailwind CSS</span>
             </div>
 
             <div className="p-8 border border-white/10 rounded-3xl bg-[#0A0F1A] hover:border-[#6C24FA]/40 transition-colors">
               <Code2 className="w-10 h-10 text-[#6C24FA] mb-6" />
               <h3 className="text-xl font-bold text-white mb-3">Custom Plugin Development</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-4">
-                Tailored plugin architecture built by our custom WordPress plugin engineers for bespoke calculators, CRM data pipelines, and external API sync.
-              </p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-4">Features built for your workflow when existing plugins do not fit.</p>
               <span className="text-xs text-[#6C24FA] font-semibold">OOP PHP · REST API · Webhooks · WP-CLI</span>
             </div>
 
             <div className="p-8 border border-white/10 rounded-3xl bg-[#0A0F1A] hover:border-[#6C24FA]/40 transition-colors">
               <ShoppingCart className="w-10 h-10 text-[#6C24FA] mb-6" />
               <h3 className="text-xl font-bold text-white mb-3">WooCommerce Online Stores</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-4">
-                High-converting eCommerce platforms featuring custom cart drawers, one-click checkout, automated inventory sync, and multi-currency pricing.
-              </p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-4">Stores with clear product pages and a simple checkout.</p>
               <span className="text-xs text-[#6C24FA] font-semibold">WooCommerce · Stripe · PayPal · Redis Cache</span>
             </div>
 
             <div className="p-8 border border-white/10 rounded-3xl bg-[#0A0F1A] hover:border-[#6C24FA]/40 transition-colors">
               <Zap className="w-10 h-10 text-[#6C24FA] mb-6" />
               <h3 className="text-xl font-bold text-white mb-3">Decoupled Headless WordPress</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-4">
-                Combine the familiar WordPress admin content interface with a high-speed Next.js frontend connected via GraphQL or REST API.
-              </p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-4">Keep the WordPress editor and serve pages through a separate modern frontend.</p>
               <span className="text-xs text-[#6C24FA] font-semibold">WPGraphQL · Next.js · Vercel Edge · ISR</span>
             </div>
 
             <div className="p-8 border border-white/10 rounded-3xl bg-[#0A0F1A] hover:border-[#6C24FA]/40 transition-colors">
               <Shield className="w-10 h-10 text-[#6C24FA] mb-6" />
               <h3 className="text-xl font-bold text-white mb-3">Security Hardening &amp; Auditing</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-4">
-                Enterprise security audits, automated database backups, Web Application Firewall (WAF) integration, and strict file permission hardening.
-              </p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-4">Updates, backups and hardening to lower security risk.</p>
               <span className="text-xs text-[#6C24FA] font-semibold">Cloudflare WAF · SSL · Fail2ban · 2FA</span>
             </div>
 
             <div className="p-8 border border-white/10 rounded-3xl bg-[#0A0F1A] hover:border-[#6C24FA]/40 transition-colors">
               <Database className="w-10 h-10 text-[#6C24FA] mb-6" />
               <h3 className="text-xl font-bold text-white mb-3">Safe Migration &amp; 301 Preservation</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-4">
-                Flawless migration of content, users, and media from legacy CMSs or builder platforms with exact 301 URL redirect maps to protect search rankings.
-              </p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-4">Move content, users and media with a redirect plan.</p>
               <span className="text-xs text-[#6C24FA] font-semibold">Zero Traffic Loss · URL Mapping · Schema Audit</span>
             </div>
           </div>
@@ -283,17 +259,15 @@ export default function WordPressDevelopmentServicesPage() {
         <div className="mb-32">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <span className="text-[#6C24FA] text-xs font-bold uppercase tracking-widest mb-3 block">Proven Methodology</span>
-            <h2 data-text-reveal className="text-3xl md:text-4xl font-black">Our WordPress Engineering &amp; QA Workflow</h2>
-            <p className="text-gray-400 text-base mt-4">
-              A disciplined, sprint-driven development process ensuring predictable delivery, clean code reviews, and seamless production launch.
-            </p>
+            <h2 data-text-reveal className="text-3xl md:text-4xl font-black">How We Build and Test</h2>
+            <p className="text-gray-400 text-base mt-4">We plan, design, build and test in clear stages, so you can review the work as it moves.</p>
           </div>
           <div className="grid md:grid-cols-4 gap-8">
             {[
-              { step: "01", title: "Information Architecture", desc: "Structuring custom post types, taxonomies, and custom fields for intuitive content editing." },
-              { step: "02", title: "Custom Theme Coding", desc: "Building a lightweight, semantic theme strictly tailored around your Figma UI design." },
-              { step: "03", title: "Plugin & API Integration", desc: "Developing custom plugins, connecting CRM workflows, and securing payment gateway endpoints." },
-              { step: "04", title: "Optimization & Launch", desc: "Object caching, database query optimization, security hardening, and zero-downtime deployment." },
+              { step: "01", title: "Information Architecture", desc: "We plan pages and menus." },
+              { step: "02", title: "Custom Theme Coding", desc: "We turn the approved design into a theme." },
+              { step: "03", title: "Plugin & API Integration", desc: "We connect the tools you use." },
+              { step: "04", title: "Optimization & Launch", desc: "We test speed and forms, then launch." },
             ].map((s, i) => (
               <div key={i} className="relative p-8 border border-white/10 rounded-3xl bg-[#07091A]">
                 <div className="text-5xl font-black text-white/5 mb-6">{s.step}</div>
@@ -354,33 +328,33 @@ export default function WordPressDevelopmentServicesPage() {
           </div>
           <div className="space-y-6">
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">Why choose custom WordPress website development instead of pre-made commercial themes?</h4>
+              <h4 className="text-lg font-bold mb-2">Why choose a custom theme over a ready-made one?</h4>
               <p className="text-gray-400 leading-relaxed">
-                Commercial themes and visual page builders load megabytes of unneeded scripts, resulting in poor Core Web Vitals and security vulnerabilities. Our custom WordPress website development utilizes clean, hand-coded PHP templates and native Gutenberg blocks that pass Core Web Vitals audits and deliver peak SEO crawlability.
+                A custom theme includes only what your business needs, which keeps the site easier to manage and often faster.
               </p>
             </div>
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">Why wordpress website development over proprietary CMS platforms like Webflow or Wix?</h4>
+              <h4 className="text-lg font-bold mb-2">Why use WordPress for a business website?</h4>
               <p className="text-gray-400 leading-relaxed">
-                When evaluating why wordpress website development is preferred by growing businesses, the primary factors are 100% data ownership, zero vendor lock-in, infinite custom plugin extensibility, and the ability to host your data on any cloud infrastructure worldwide.
+                It lets your team edit content easily, has a large plugin ecosystem and gives you control over your website.
               </p>
             </div>
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">What services does your custom wordpress plugin development company provide?</h4>
+              <h4 className="text-lg font-bold mb-2">Do you build custom WordPress plugins?</h4>
               <p className="text-gray-400 leading-relaxed">
-                Our custom wordpress plugin development company provides secure, object-oriented plugin architecture tailored to your specific business logic, third-party API synchronizations, CRM integrations, and automated payment gateway workflows without bloating your database.
+                Yes. When an existing plugin does not fit, we can build the feature your business needs.
               </p>
             </div>
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">Can a woocommerce website development company scale an online store to thousands of products?</h4>
+              <h4 className="text-lg font-bold mb-2">Can WooCommerce handle a large catalogue?</h4>
               <p className="text-gray-400 leading-relaxed">
-                Yes, as a specialized woocommerce website development company, we optimize database schemas, implement Redis object caching, configure Elasticsearch product search, and streamline checkout funnels for high-volume enterprise stores.
+                Yes, with suitable hosting, a lean setup and regular maintenance.
               </p>
             </div>
             <div className="border-b border-white/10 pb-6">
-              <h4 className="text-lg font-bold mb-2">How does WTechVerce deliver custom wordpress web development without risking downtime or traffic loss?</h4>
+              <h4 className="text-lg font-bold mb-2">Will a rebuild affect my current traffic?</h4>
               <p className="text-gray-400 leading-relaxed">
-                Our custom wordpress web development process uses staging environments, strict database migration scripts, comprehensive 301 URL redirect maps, and automated SEO schema preservation to ensure a zero-downtime transition.
+                Rankings can move after any rebuild. We reduce the risk by mapping redirects, keeping useful content and testing before launch.
               </p>
             </div>
           </div>

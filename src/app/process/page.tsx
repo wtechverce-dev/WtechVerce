@@ -11,7 +11,7 @@ const steps = [
     num: "01",
     phase: "Discovery",
     title: "Deep Dive Into Your Vision",
-    description: "We start with an in-depth discovery session to fully understand your business goals, target audience, technical constraints, and success metrics. No assumptions — only clarity.",
+    description: "We learn about your business, customers and goals.",
     duration: "1–2 Weeks",
     deliverables: ["Requirements document", "Market analysis", "Competitor audit", "Project roadmap"],
     color: "#FD4F00",
@@ -20,7 +20,7 @@ const steps = [
     num: "02",
     phase: "Planning",
     title: "Architecture & Strategy",
-    description: "We design the complete technical architecture, database schema, API contracts, and user flows. Every decision is made intentionally to support scale, performance, and maintainability.",
+    description: "We plan the pages, features and timeline.",
     duration: "1–2 Weeks",
     deliverables: ["System architecture", "Wireframes", "Tech stack decision", "Sprint plan"],
     color: "#FF8833",
@@ -29,7 +29,7 @@ const steps = [
     num: "03",
     phase: "Design",
     title: "World-Class UI/UX",
-    description: "Our designers craft visually stunning, user-centric interfaces. We use Figma for high-fidelity prototypes, establish a full design system, and iterate until perfection.",
+    description: "We design the screens and review them with you.",
     duration: "2–3 Weeks",
     deliverables: ["Design system", "UI screens", "Interactive prototype", "Design handoff"],
     color: "#8A2BE2",
@@ -38,7 +38,7 @@ const steps = [
     num: "04",
     phase: "SEO & Content",
     title: "SEO Architecture",
-    description: "Before coding begins, we map out keyword strategies, semantic HTML structures, and internal linking models to ensure your site is built to rank from day one.",
+    description: "We match each page to a search topic and set up its structure.",
     duration: "1 Week",
     deliverables: ["Keyword mapping", "URL structure", "Schema plan", "Content guidelines"],
     color: "#6B21A8",
@@ -47,7 +47,7 @@ const steps = [
     num: "05",
     phase: "Development",
     title: "Precision Engineering",
-    description: "Our engineers bring the designs to life with clean, scalable, and thoroughly tested code. We operate in 2-week sprints with continuous deliveries so you see progress constantly.",
+    description: "We build the site or app and share progress.",
     duration: "4–12 Weeks",
     deliverables: ["Working application", "API integration", "CMS setup", "Admin dashboard"],
     color: "#16a34a",
@@ -56,7 +56,7 @@ const steps = [
     num: "06",
     phase: "QA & Testing",
     title: "Battle-Tested Quality",
-    description: "Rigorous testing across devices, browsers, screen sizes, and load scenarios ensures your product is bulletproof before it reaches your users.",
+    description: "We test links, forms, layouts and speed.",
     duration: "1–2 Weeks",
     deliverables: ["Bug-free release", "Performance audit", "Security check", "Mobile QA"],
     color: "#FD4F00",
@@ -65,7 +65,7 @@ const steps = [
     num: "07",
     phase: "Launch",
     title: "Smooth Deployment",
-    description: "We handle deployment to production, configure CDN, SSL, and server scaling. We ensure zero downtime and a flawless transition to the live environment.",
+    description: "We launch, check redirects and set up tracking.",
     duration: "1 Week",
     deliverables: ["Live deployment", "Monitoring setup", "Analytics integration", "Final sign-off"],
     color: "#8A2BE2",
@@ -74,7 +74,7 @@ const steps = [
     num: "08",
     phase: "Growth",
     title: "Maintenance & Scaling",
-    description: "Post-launch, we stay engaged to resolve issues, optimize performance, implement A/B testing, and support your ongoing business growth.",
+    description: "We handle updates and help you grow with SEO and marketing.",
     duration: "Ongoing",
     deliverables: ["Uptime monitoring", "Security patches", "Feature updates", "Conversion tracking"],
     color: "#FF8833",
@@ -105,10 +105,7 @@ export default function ProcessPage() {
               Build Websites
             </span>
           </h1>
-          <p className="text-lg text-gray-400 leading-relaxed">
-            A battle-tested, transparent, and results-driven process that transforms
-            complex ideas into polished digital products — on time, every time.
-          </p>
+          <p className="text-lg text-gray-400 leading-relaxed">Clear steps from the first conversation to launch and growth, with updates along the way.</p>
         </motion.div>
       </section>
 

@@ -108,10 +108,7 @@ export default function PortfolioPage() {
               Speaks
             </span>
           </h1>
-          <p className="text-lg text-gray-400 leading-relaxed max-w-xl">
-            Every project is a story of partnership, innovation, and impact.
-            Here&apos;s what we&apos;ve built for ambitious teams around the world.
-          </p>
+          <p className="text-lg text-gray-400 leading-relaxed max-w-xl">See the goal, the challenge and the solution behind each project.</p>
         </motion.div>
       </section>
 
@@ -215,9 +212,7 @@ export default function PortfolioPage() {
               something amazing?
             </span>
           </h2>
-          <p className="text-gray-400 mb-10 max-w-xl mx-auto">
-            Let&apos;s turn your vision into a product that stands out.
-          </p>
+          <p className="text-gray-400 mb-10 max-w-xl mx-auto">Tell us what you want to build and how you want it to grow.</p>
           <Button href="/contact" variant="primary" size="lg">
             Start a Project <ExternalLink className="w-5 h-5" />
           </Button>

@@ -90,9 +90,7 @@ export default function ContactPage() {
               Together
             </span>
           </h1>
-          <p className="text-lg text-gray-400 max-w-xl mx-auto">
-            Have a project in mind? Tell us about it and we&apos;ll get back to you within 24 hours.
-          </p>
+          <p className="text-lg text-gray-400 max-w-xl mx-auto">Tell us about your website, online store, app, SEO or marketing needs and we will get back to you.</p>
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 relative z-10">

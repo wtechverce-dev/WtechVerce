@@ -47,9 +47,7 @@ export default function PakistanWebDevelopmentService() {
               Company in Pakistan
             </span>
           </h1>
-          <p className="text-xl text-gray-400 leading-relaxed mb-10">
-            Elevate your business with a premium digital presence. We build fast, scalable, and secure web applications for startups and enterprises across Pakistan and the globe.
-          </p>
+          <p className="text-xl text-gray-400 leading-relaxed mb-10">We build websites and online stores for businesses in Pakistan and abroad, then help them get found with SEO and digital marketing.</p>
           <Button href="/contact" variant="primary" size="lg" filled>
             Consult With Our Experts <ArrowRight className="w-5 h-5 ml-2" />
           </Button>
@@ -58,9 +56,7 @@ export default function PakistanWebDevelopmentService() {
         <div className="grid md:grid-cols-2 gap-16 mb-32">
           <div>
             <h2 className="text-3xl font-black mb-6">Local Expertise. Global Standards.</h2>
-            <p className="text-gray-400 mb-6 leading-relaxed">
-              Based in Pakistan, WTechVerce delivers world-class web development, ecommerce solutions, and software architectures. Whether you are a local business trying to dominate your market or an international firm looking for top-tier talent, we bridge the gap.
-            </p>
+            <p className="text-gray-400 mb-6 leading-relaxed">Based in Pakistan, WTechVerce works online with local and international clients. We plan each website around your customers and keep you updated as it is built.</p>
           </div>
           <div className="grid grid-cols-2 gap-6">
             {[
@@ -83,9 +79,7 @@ export default function PakistanWebDevelopmentService() {
             <h3 className="text-2xl md:text-3xl font-black text-white mb-3">
               How Much Does Website Development Cost in Pakistan?
             </h3>
-            <p className="text-gray-400 text-sm md:text-base leading-relaxed">
-              Read our transparent 2026 breakdown of custom website, SaaS platform, and eCommerce store pricing in Pakistan.
-            </p>
+            <p className="text-gray-400 text-sm md:text-base leading-relaxed">Read our 2026 guide to website costs in Pakistan and what changes the price.</p>
           </div>
           <div className="flex flex-col sm:flex-row gap-3 shrink-0">
             <Button href="/blog/website-development-cost-pakistan-2026" variant="outline" size="md">

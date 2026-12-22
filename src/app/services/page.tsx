@@ -37,7 +37,7 @@ const allServices = [
     icon: <Code className="w-7 h-7" />,
     title: "Web Development",
     slug: "web-development-services",
-    description: "Custom, high-performance websites and web applications built from scratch to perfectly align with your business goals.",
+    description: "Fast, mobile friendly websites planned around your customers.",
     features: ["Custom Web Apps", "React / Next.js", "Performance Optimized", "Scalable Architecture"],
     color: "#FD4F00",
   },
@@ -45,7 +45,7 @@ const allServices = [
     icon: <Cloud className="w-7 h-7" />,
     title: "WordPress Development",
     slug: "wordpress-development-services",
-    description: "Premium WordPress websites that are fast, secure, and easy for your team to manage without writing code.",
+    description: "Easy to edit WordPress websites with custom design and SEO setup.",
     features: ["Custom Themes", "Plugin Integration", "Headless WordPress", "Speed Optimization"],
     color: "#6C24FA",
   },
@@ -53,7 +53,7 @@ const allServices = [
     icon: <Settings className="w-7 h-7" />,
     title: "Ecommerce Development",
     slug: "ecommerce-development-services",
-    description: "Conversion-focused online stores built on WooCommerce or Shopify that turn visitors into paying customers.",
+    description: "Online stores with clear product pages and a simple checkout.",
     features: ["Custom Storefronts", "Payment Integration", "Inventory Sync", "Conversion Optimized"],
     color: "#FF8833",
   },
@@ -61,7 +61,7 @@ const allServices = [
     icon: <LayoutTemplate className="w-7 h-7" />,
     title: "UI/UX Design",
     slug: "ui-ux-design-services",
-    description: "Data-backed design systems and user interfaces that look stunning and guide users seamlessly to conversion.",
+    description: "Clear website and app screens, from wireframes to prototypes.",
     features: ["User Research", "Wireframing", "High-Fidelity UI", "Interactive Prototypes"],
     color: "#6B21A8",
   },
@@ -69,7 +69,7 @@ const allServices = [
     icon: <Server className="w-7 h-7" />,
     title: "Website Redesign",
     slug: "website-redesign-services",
-    description: "Complete strategic overhauls of outdated websites to improve aesthetics, fix technical debt, and increase ROI.",
+    description: "A fresh design for an older website, with redirects planned.",
     features: ["UX Audit", "Modernization", "Content Migration", "No-Downtime Launch"],
     color: "#FD4F00",
   },
@@ -77,7 +77,7 @@ const allServices = [
     icon: <Smartphone className="w-7 h-7" />,
     title: "Mobile App Development",
     slug: "mobile-app-development-services",
-    description: "Native iOS & Android and cross-platform mobile apps engineered for fluid performance and high user retention.",
+    description: "Android and iOS apps for startups and small businesses.",
     features: ["Native iOS & Android", "Cross-Platform Apps", "Mobile Wireframing", "App Store Launch"],
     color: "#00B4D8",
   },
@@ -85,7 +85,7 @@ const allServices = [
     icon: <Cpu className="w-7 h-7" />,
     title: "SEO Services",
     slug: "seo-services",
-    description: "Data-driven Search Engine Optimization to dominate local and global search results, driving high-intent organic traffic.",
+    description: "Keyword research, technical fixes and content that help people find you.",
     features: ["Local SEO", "Technical SEO", "Content Strategy", "Link Building"],
     color: "#4C1D95",
   },
@@ -121,11 +121,7 @@ export default function ServicesPage() {
               </span>
             </h1>
 
-            <p className="text-lg text-gray-400 mb-8 leading-relaxed max-w-lg">
-              From modern web applications and multi-tenant SaaS products to custom software systems — every project
-              is crafted with meticulous attention to detail, cutting-edge technology,
-              and a relentless focus on results.
-            </p>
+            <p className="text-lg text-gray-400 mb-8 leading-relaxed max-w-lg">Websites, online stores, apps, SEO and digital marketing for startups and small businesses.</p>
 
             <div className="flex flex-col gap-3">
               {["High-Availability Cloud Architecture", "Enterprise-Grade Security", "Scalable Modular Codebases", "Dedicated Engineering Team"].map((item, i) => (
@@ -175,9 +171,7 @@ export default function ServicesPage() {
                 Capabilities
               </span>
             </h2>
-            <p className="text-gray-400 max-w-2xl mx-auto text-lg">
-              Everything you need to build, launch, and scale a world-class digital product.
-            </p>
+            <p className="text-gray-400 max-w-2xl mx-auto text-lg">Help to build your online presence and then grow it.</p>
           </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
